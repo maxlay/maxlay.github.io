@@ -66117,6 +66117,329 @@ proxies:
     short-id: 2da72ce6
   servername: navi.bankrate.com
   client-fingerprint: chrome
+- name: 'ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞 #2'
+  password: 2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o
+  port: 443
+  server: pixelcast.wwwinternetvideo.click
+  skip-cert-verify: true
+  sni: pixelcast.wwwinternetvideo.click
+  tls: false
+  type: hysteria2
+- name: 🇮🇹233375 | ⚡️Telegram = t.me/L...
+  password: 42b71959b54440d0eabea97516ceacb7e0722c89ccf27539c1e6fb55a658c117
+  port: 31443
+  server: 172.232.214.24
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: 🇺🇸233334 | ⚡️Telegram = t.me/L...
+  password: 656cbecc-762f-406d-ae0d-847dae18f67a
+  port: 26003
+  server: 154.31.157.67
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: 🇸🇪233376 | ⚡️Telegram = t.me/L...
+  password: b30a65eb02a5574777e74d752169bfcdbbde5da18317119f12d2f8404cd31e01
+  port: 31443
+  server: 172.232.136.76
+  tls: false
+  type: hysteria2
+- name: ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🩹
+  password: umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx
+  port: 443
+  server: de.1.22.washing.help
+  skip-cert-verify: true
+  sni: germany1.h2corp.local
+  tls: false
+  type: hysteria2
+- name: ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🌵
+  password: umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx
+  port: 443
+  server: hold.wwwinternetvideo.click
+  skip-cert-verify: true
+  sni: germany1.h2corp.local
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #11'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpNJey
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #12'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpNJey
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: '@nekopingbot_44090 🇷🇺 ⚡️'
+  password: wrSuBorIlf
+  port: 443
+  server: 72.56.116.57
+  skip-cert-verify: true
+  sni: hys9.wba-pn.ru
+  tls: false
+  type: hysteria2
+- name: ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🦔
+  password: zhangyang
+  port: 6443
+  server: 130.61.50.75
+  skip-cert-verify: true
+  sni: 130.61.50.75
+  tls: false
+  type: hysteria2
+- name: 🇨🇳 CN_71
+  server: sclass-01.catcat321.com
+  port: 20018
+  type: trojan
+  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
+  sni: hk.catxstar.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇨🇳 CN_72
+  server: sclass-01.catcat321.com
+  port: 20177
+  type: trojan
+  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
+  sni: sg.catxstar.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇨🇳 CN_73
+  server: sclass-01.catcat321.com
+  port: 20103
+  type: trojan
+  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
+  sni: hk.catxstar.com
+  skip-cert-verify: true
+  udp: true
+- name: '🇩🇪 德国 | DEU 2 #5'
+  server: pebble.gerqix.online
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  servername: windlass.gerqix.online
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de2.v1
+  udp: true
+- name: '🇩🇪 德国 | DEU 8 #3'
+  server: foliose.merlano.monster
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - http/1.1
+  servername: bookcloth.merlano.monster
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de2/stream
+    headers:
+      Host: foliose.merlano.monster
+  udp: true
+- name: 🇩🇪 德国 | DEU 9
+  server: 109.94.164.74
+  port: 2080
+  type: vmess
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: '🇩🇪 德国 | DEU 15 #2'
+  server: 47.254.170.95
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '🇩🇪 德国 | DEU 17 #4'
+  server: harbor.gerqix.online
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - http/1.1
+  servername: moorhen.gerqix.online
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de1/stream
+    headers:
+      Host: harbor.gerqix.online
+  udp: true
+- name: '🇩🇪 德国 | DEU 18 #2'
+  server: enter.toyotacamry2026.ir
+  port: 42130
+  type: vless
+  uuid: 2729e79d-1638-403d-b55c-83c2182a7ea0
+  tls: true
+  encryption: mlkem768x25519plus.native.0rtt.7uOyrccvTH3o41kiN6Rqh7gb3jyvBhcLGhaXL2e1K3o
+  servername: login.zanjanphone.ir
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: login.zanjanphone.ir
+  udp: true
+- name: 🇪🇪 爱沙尼亚 | EST 2
+  server: 82.202.182.12
+  port: 5269
+  type: vless
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  tls: true
+  reality-opts:
+    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
+    short-id: 9473acb8aaf08627
+  servername: max.ru
+  client-fingerprint: qq
+  udp: true
+- name: '🇰🇷 韩国 | KOR #7'
+  server: 3.38.117.53
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: '🇰🇷 韩国 | KOR 2 #2'
+  server: 3.38.117.53
+  port: 8443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  udp: true
+- name: '🇰🇷 韩国 | KOR 3 #4'
+  server: 3.38.117.53
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  servername: heimlab.kr
+  client-fingerprint: chrome
+  udp: true
+- name: '🇳🇱 荷兰 | NLD #9'
+  server: 160.5.217.204
+  port: 80
+  type: vless
+  uuid: ecf6424f-b280-46c9-8522-08c814b3fb69
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: '🇵🇱 波兰 | POL #2'
+  server: 85.208.86.68
+  port: 443
+  type: vless
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  tls: true
+  alpn:
+  - h2
+  servername: river-3-317.rtbcdn.ru
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: api.v1.StreamService
+  udp: true
+- name: 'ProxyPool | 🇷🇺 俄罗斯 | RUS 2 #2'
+  server: 185.189.195.19
+  port: 443
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: ktbglppbcjbtwbwidu.fcloudservices.site
+  client-fingerprint: firefox
+  udp: true
+- name: '🇸🇬 新加坡 | SGP #11'
+  server: 54.179.237.144
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
+    short-id: 819a87bf1651bf44
+  servername: edgee.io
+  client-fingerprint: chrome
+  udp: true
+- name: 🇸🇬 新加坡 | SGP 2
+  server: 54.179.237.144
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: '🇸🇬 新加坡 | SGP 3 #4'
+  server: 54.179.237.144
+  port: 8443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  udp: true
+- name: '🇹🇼 🇨🇳 台湾 | TWN 2 #8'
+  server: theme.lovehk.xyz
+  port: 443
+  type: anytls
+  password: 5bf1456a-bcbd-4945-9adb-01a66c361d60
+  udp: true
+  sni: theme.lovehk.xyz
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 2
+  server: 141.193.213.20
+  port: 8443
+  type: vless
+  uuid: 131e581e-42c2-474d-a22f-91d19f5b4652
+  tls: true
+  servername: sg16.gigaray.store
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /gigaray
+    headers:
+      Host: sg16.gigaray.store
+  udp: true
+- name: '🇺🇸 美国 | USA 3 #4'
+  server: 177.1.187.227
+  port: 8443
+  type: vless
+  uuid: 8af1ac56-283b-4fc5-bb33-6892498a0592
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: R4druLIO_Vb9TrkYUUWsof5S4e5kwaAjh9qQob2kLlI
+  servername: ofd.ru
+  client-fingerprint: edge
+  udp: true
 proxy-groups:
 - name: 🚀 自动优选
   type: url-test
@@ -71871,6 +72194,38 @@ proxy-groups:
   - '🇸🇬 新加坡 | SGP #10'
   - '🇹🇭 泰国 | THA #3'
   - '🇹🇼 🇨🇳 台湾 | TWN #3'
+  - 'ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞 #2'
+  - 🇮🇹233375 | ⚡️Telegram = t.me/L...
+  - 🇺🇸233334 | ⚡️Telegram = t.me/L...
+  - 🇸🇪233376 | ⚡️Telegram = t.me/L...
+  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🩹
+  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🌵
+  - 'Telegram@vpnjey #11'
+  - 'Telegram@vpnjey #12'
+  - '@nekopingbot_44090 🇷🇺 ⚡️'
+  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🦔
+  - 🇨🇳 CN_71
+  - 🇨🇳 CN_72
+  - 🇨🇳 CN_73
+  - '🇩🇪 德国 | DEU 2 #5'
+  - '🇩🇪 德国 | DEU 8 #3'
+  - 🇩🇪 德国 | DEU 9
+  - '🇩🇪 德国 | DEU 15 #2'
+  - '🇩🇪 德国 | DEU 17 #4'
+  - '🇩🇪 德国 | DEU 18 #2'
+  - 🇪🇪 爱沙尼亚 | EST 2
+  - '🇰🇷 韩国 | KOR #7'
+  - '🇰🇷 韩国 | KOR 2 #2'
+  - '🇰🇷 韩国 | KOR 3 #4'
+  - '🇳🇱 荷兰 | NLD #9'
+  - '🇵🇱 波兰 | POL #2'
+  - 'ProxyPool | 🇷🇺 俄罗斯 | RUS 2 #2'
+  - '🇸🇬 新加坡 | SGP #11'
+  - 🇸🇬 新加坡 | SGP 2
+  - '🇸🇬 新加坡 | SGP 3 #4'
+  - '🇹🇼 🇨🇳 台湾 | TWN 2 #8'
+  - 🇺🇸 美国 | USA 2
+  - '🇺🇸 美国 | USA 3 #4'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -77628,6 +77983,38 @@ proxy-groups:
   - '🇸🇬 新加坡 | SGP #10'
   - '🇹🇭 泰国 | THA #3'
   - '🇹🇼 🇨🇳 台湾 | TWN #3'
+  - 'ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞 #2'
+  - 🇮🇹233375 | ⚡️Telegram = t.me/L...
+  - 🇺🇸233334 | ⚡️Telegram = t.me/L...
+  - 🇸🇪233376 | ⚡️Telegram = t.me/L...
+  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🩹
+  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🌵
+  - 'Telegram@vpnjey #11'
+  - 'Telegram@vpnjey #12'
+  - '@nekopingbot_44090 🇷🇺 ⚡️'
+  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🦔
+  - 🇨🇳 CN_71
+  - 🇨🇳 CN_72
+  - 🇨🇳 CN_73
+  - '🇩🇪 德国 | DEU 2 #5'
+  - '🇩🇪 德国 | DEU 8 #3'
+  - 🇩🇪 德国 | DEU 9
+  - '🇩🇪 德国 | DEU 15 #2'
+  - '🇩🇪 德国 | DEU 17 #4'
+  - '🇩🇪 德国 | DEU 18 #2'
+  - 🇪🇪 爱沙尼亚 | EST 2
+  - '🇰🇷 韩国 | KOR #7'
+  - '🇰🇷 韩国 | KOR 2 #2'
+  - '🇰🇷 韩国 | KOR 3 #4'
+  - '🇳🇱 荷兰 | NLD #9'
+  - '🇵🇱 波兰 | POL #2'
+  - 'ProxyPool | 🇷🇺 俄罗斯 | RUS 2 #2'
+  - '🇸🇬 新加坡 | SGP #11'
+  - 🇸🇬 新加坡 | SGP 2
+  - '🇸🇬 新加坡 | SGP 3 #4'
+  - '🇹🇼 🇨🇳 台湾 | TWN 2 #8'
+  - 🇺🇸 美国 | USA 2
+  - '🇺🇸 美国 | USA 3 #4'
   - DIRECT
 rules:
 - MATCH,🌍 手动切换
