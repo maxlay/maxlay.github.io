@@ -83082,6 +83082,1086 @@ proxies:
     grpc-mode: gun
     grpc-service-name: UCLOUD
   udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 机场推荐:dafei.de 美国 129
+  network: ws
+  port: 443
+  server: 199.181.197.1
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+  xudp: true
+  packet-encoding: xudp
+  servername: guanwang.awsno.com
+- name: 🇳🇴 机场推荐:dafei.de 挪威 01
+  port: 9443
+  server: 146.70.170.210
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '@VPsave #6'
+  password: 8bb68d04-6973-11ee-b518-f23c9164ca5d
+  port: 443
+  server: fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '@vasl_bashim #1'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.113
+  skip-cert-verify: false
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: '@VPsave #1 #5'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: 2.27.23.242
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- name: '@VPsave #2 #4'
+  password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
+  port: 443
+  server: 120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com
+  sni: 120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '@VPsave #4 #3'
+  password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
+  port: 443
+  server: b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '@VPsave #6 #2'
+  password: self
+  port: 443
+  server: vps.wannian.fun
+  sni: vps.wannian.fun
+  tls: false
+  type: hysteria2
+- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
+  name: 美国|@ripaojiedian
+  password: RZFRJEdyQQ3JKgYhzhXjhuX1
+  port: 443
+  server: 143.203.81.124
+  skip-cert-verify: true
+  sni: us1.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- name: '🇬🇧 英国 | GBR 3 #2'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: eukhost.com
+  skip-cert-verify: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: '🇺🇸 美国 | USA 20 #2'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 43651efe.cf.877774.xyz
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- name: '🇨🇦 加拿大 | CAN #7'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 23.227.38.99
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇩🇪 德国 | DEU #1 #3'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: '🇬🇧 英国 | GBR #8'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 88.218.92.205
+  skip-cert-verify: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: '🇬🇧 英国 | GBR 2 #2'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 165.22.87.79
+  skip-cert-verify: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: '🇬🇧 英国 | GBR 4 #2'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 77.239.98.161
+  skip-cert-verify: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: '🇭🇰 香港 | HKG 3 #5'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 165.245.181.78
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- name: '🇭🇰 香港 | HKG 4 #5'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 2096
+  server: 23.147.232.7
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- name: '🇭🇰 香港 | HKG 5 #6'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 8443
+  server: 91.99.169.165
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- name: '🇭🇰 香港 | HKG 6 #3'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 2053
+  server: 179.255.123.150
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- name: '🇭🇰 香港 | HKG 7 #2'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 141.98.41.28
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- name: '🇲🇾 马来西亚 | MYS #3'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 64.226.100.119
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- name: 🇲🇾 马来西亚 | MYS 2
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 2053
+  server: 62.171.141.237
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- name: 🇲🇾 马来西亚 | MYS 3
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 179.43.156.121
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- name: 🇲🇾 马来西亚 | MYS 4
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 85.237.207.141
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- name: 🇲🇾 马来西亚 | MYS 5
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 46.250.244.12
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- name: '🇸🇬 新加坡 | SGP 2 #5'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 206.189.151.133
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  name: '🇸🇬 新加坡 | SGP #4 #6'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 13.212.21.192
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: '🇹🇼 🇨🇳 台湾 | TWN #5'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: t2w2t2w2.bpca2026.top
+  skip-cert-verify: true
+  sni: t2w2t2w2.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: t2w2t2w2.bpca2026.top
+    path: /images
+- name: '🇹🇼 🇨🇳 台湾 | TWN 2 #9'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: /images
+- name: '🇺🇸 美国 | USA #14'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 159.195.76.131
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇺🇸 美国 | USA 2 #4'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 141.98.41.80
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇺🇸 美国 | USA 4 #6'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 193.219.97.183
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇺🇸 美国 | USA #5 #9'
+  port: 35546
+  server: 104.194.132.107
+  tls: false
+  type: vless
+  udp: true
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+  ws-opts:
+    path: /
+- name: '🇺🇸 美国 | USA 7 #6'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 141.98.41.29
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇺🇸 美国 | USA 8 #4'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 172.86.126.128
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇺🇸 美国 | USA 9 #4'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 131.196.254.151
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇺🇸 美国 | USA 10 #3'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 45.192.200.133
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇺🇸 美国 | USA 11 #3'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 35.78.169.69
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 🇺🇸 美国 | USA 12
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 8443
+  server: 216.238.79.83
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇺🇸 美国 | USA 13 #2'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 5.181.158.96
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇺🇸 美国 | USA 15 #2'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 107.170.49.53
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇺🇸 美国 | USA 16 #2'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 206.189.146.48
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇺🇸 美国 | USA 18 #2'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 104.248.153.206
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #19 #2'
+  network: ws
+  port: 443
+  server: guessable-turnpikes.cdn-content.com
+  servername: guessable-turnpikes.cdn-content.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 977a195d-42cd-4ebe-be36-19eb15ce79fb
+  ws-opts:
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+    path: /ws
+- name: 🇺🇸 美国 | USA 21
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 132.243.28.205
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇺🇸 美国 | USA 22 #2'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 2087
+  server: 47.250.81.46
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_1|3.0MB/s
+  port: 443
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 7a0120ca0e48b68d
+  server: ger10.starmy.store
+  servername: ger10.starmy.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇮🇹IT_7|1.6MB/s
+  network: ws
+  port: 443
+  server: thumbs.plumstatic.com
+  servername: thumbs.plumstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /ws
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇫🇷FR_1|1.0MB/s
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  server: 104.224.47.81
+  servername: crops-video.download
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  xudp: true
+- alterId: 1
+  cipher: auto
+  name: 🇯🇵JP_1|4.6MB/s
+  port: 21583
+  server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
+  servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU 9 #3'
+  port: 5382
+  server: dashboard.abdshop.top
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: d67ae4d2-5cbf-4a27-91a5-442495ba347b
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  name: '🇰🇷 韩国 | KOR #1 #23'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 13.124.59.246
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #1 #5'
+  network: ws
+  port: 443
+  server: ghosts-spasm.quick-cdn.net
+  servername: ghosts-spasm.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: b7eb28c2-9bd0-4c53-859c-dc0646288b8c
+  ws-opts:
+    headers:
+      Host: ghosts-spasm.quick-cdn.net
+    path: /ws
+- name: '🇩🇪 德国 | DEU 4 #7'
+  server: 63.189.233.45
+  port: 39011
+  type: vless
+  uuid: eb4732c1-b7c4-4dae-8d6d-ca0237fcc831
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: 63.189.233.45
+  client-fingerprint: chrome
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
+    headers:
+      Host:
+      - amp-api.games.apple.com
+  udp: true
+- name: '🇩🇪 德国 | DEU 5 #3'
+  server: gery.dimoby.ir
+  port: 80
+  type: vless
+  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
+  tls: false
+  network: ws
+  ws-opts:
+    path: /WEbSOCKLET
+    headers:
+      Host: gery.dimoby.ir
+  udp: true
+- name: '🇩🇪 德国 | DEU 6 #2'
+  server: 89.127.4.161
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  udp: true
+- name: '🇫🇷 法国 | FRA #3'
+  server: pub.plumstatic.com
+  port: 443
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: pub.plumstatic.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: pub.plumstatic.com
+  udp: true
+- name: '🇮🇱 以色列 | ISR #3'
+  server: 79.182.39.180
+  port: 443
+  type: vless
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0
+    short-id: d5f229ca5b84385c
+  servername: cdn-us.floweb.club
+  client-fingerprint: chrome
+  udp: true
+- name: '🇯🇵 日本 | JPN #9'
+  server: JP032006.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: d774e1a6-a606-4ca8-a9f5-ce311bb236e5
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: JP032006.ssgreen.org
+  udp: true
+- name: '🇯🇵 日本 | JPN 2 #8'
+  server: JP032011.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 901145de-ec56-4e5c-babd-44ab7a0b633d
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: JP032011.ssgreen.org
+  udp: true
+- name: '🇰🇷 韩国 | KOR #10'
+  server: 3.36.73.23
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  servername: momentivemate.com
+  client-fingerprint: chrome
+  udp: true
+- name: '🇰🇷 韩国 | KOR 2 #5'
+  server: 3.36.73.23
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: '🇲🇾 马来西亚 | MYS #4'
+  server: 3456f1.cloudflare.182682.xyz
+  port: 443
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+  udp: true
+- name: ProxyPool | 🇳🇱 荷兰 | NLD 4
+  server: 185.134.203.106
+  port: 443
+  type: vless
+  uuid: c9dcf142-10a2-4864-8359-71d4a211b512
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 1.3.3.7
+  client-fingerprint: chrome
+  udp: true
+- name: '🇸🇬 新加坡 | SGP 2 #6'
+  server: 175.41.177.22
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
+    short-id: 819a87bf1651bf44
+  servername: mfkq.net
+  client-fingerprint: chrome
+  udp: true
+- name: ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 2
+  server: theme.lovehk.xyz
+  port: 443
+  type: anytls
+  password: 4c5cde65-1d74-4657-9813-85fa09d0107f
+  udp: true
+  sni: theme.lovehk.xyz
+  skip-cert-verify: true
+- name: '🇺🇸 美国 | USA #15'
+  server: US122207.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 003819b5-4c28-42df-a60a-e203f73e7e17
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US122207.ssgreen.org
+  udp: true
+- name: '🇺🇸 美国 | USA 2 #5'
+  server: US032023.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: de1de8a8-9aaa-466c-b2bd-a5d83196f026
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032023.ssgreen.org
+  udp: true
+- name: '🇺🇸 美国 | USA 3 #7'
+  server: US032014.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 88181a86-1e7d-4103-92f1-7cf459227712
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032014.ssgreen.org
+  udp: true
+- name: '🇺🇸 美国 | USA 4 #7'
+  server: US122209.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 30308a78-af50-41e5-a26f-3da758a8a72f
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US122209.ssgreen.org
+  udp: true
+- name: '🇺🇸 美国 | USA 5 #2'
+  server: US032024.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 9465821e-3544-4a52-bade-887e5ea5d063
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032024.ssgreen.org
+  udp: true
+- name: '🇺🇸 美国 | USA 6 #6'
+  server: US032018.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 3fe157eb-6a03-4046-9ce3-3a303cb7c7c9
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032018.ssgreen.org
+  udp: true
+- name: '🇺🇸 美国 | USA 7 #7'
+  server: US032022.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: a7313b7d-b1d9-4f5b-a212-4fa48a9a2394
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032022.ssgreen.org
+  udp: true
+- name: '🇺🇸 美国 | USA 8 #5'
+  server: adheres-scruple.quick-cdn.net
+  port: 443
+  type: vless
+  uuid: 172db2f1-9180-4e5b-b1f5-0dfd0a05d496
+  tls: true
+  alpn:
+  - http/1.1
+  servername: adheres-scruple.quick-cdn.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+  udp: true
+- name: '🇺🇸 美国 | USA 9 #5'
+  server: 104.223.109.230
+  port: 35001
+  type: anytls
+  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
+  udp: true
+  sni: bing.com
+  skip-cert-verify: true
+- name: '🇺🇸 美国 | USA 12 #2'
+  server: US032022.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 0ce448f4-f43f-4d73-adc3-6ed72fc2b4df
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032022.ssgreen.org
+  udp: true
+- name: '🇺🇸 美国 | USA 16 #3'
+  server: US032019.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 92633f33-ccb6-4eba-a277-ff95d04027cb
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032019.ssgreen.org
+  udp: true
+- name: 🇺🇸 美国 | USA 17
+  server: US122206.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: eac8a821-f188-4441-bc1c-f01f6be860b0
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US122206.ssgreen.org
+  udp: true
+- name: '🇺🇸 美国 | USA 18 #3'
+  server: US032021.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 918206e7-0429-423a-b36d-6154fb801761
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032021.ssgreen.org
+  udp: true
+- name: 🇺🇸 美国 | USA 19
+  server: US032017.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 5d43d3cc-044f-448c-b570-618193b17c96
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032017.ssgreen.org
+  udp: true
+- name: '🇺🇸 美国 | USA 20 #3'
+  server: US122201.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: caf59ea6-b5a1-4881-88e7-d268b6762324
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US122201.ssgreen.org
+  udp: true
+- name: '🇻🇳 越南 | VNM #2'
+  server: eu124.cdn77.icu
+  port: 20084
+  type: vless
+  uuid: 1c5bd7a5-319e-47fa-9454-e60e6acb8f39
+  tls: true
+  reality-opts:
+    public-key: EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8
+    short-id: 1ed136481e0ede74
+  servername: eu122.cdn77.icu
+  client-fingerprint: firefox
+  udp: true
 proxy-groups:
 - name: 🚀 自动优选
   type: url-test
@@ -90238,6 +91318,89 @@ proxy-groups:
   - '🇺🇸 美国 | USA 3 #6'
   - '🇺🇸 美国 | USA 4 #5'
   - '🇺🇸 美国 | USA 8 #3'
+  - 🇺🇸 机场推荐:dafei.de 美国 129
+  - 🇳🇴 机场推荐:dafei.de 挪威 01
+  - '@VPsave #6'
+  - '@vasl_bashim #1'
+  - '@VPsave #1 #5'
+  - '@VPsave #2 #4'
+  - '@VPsave #4 #3'
+  - '@VPsave #6 #2'
+  - 美国|@ripaojiedian
+  - '🇬🇧 英国 | GBR 3 #2'
+  - '🇺🇸 美国 | USA 20 #2'
+  - '🇨🇦 加拿大 | CAN #7'
+  - '🇩🇪 德国 | DEU #1 #3'
+  - '🇬🇧 英国 | GBR #8'
+  - '🇬🇧 英国 | GBR 2 #2'
+  - '🇬🇧 英国 | GBR 4 #2'
+  - '🇭🇰 香港 | HKG 3 #5'
+  - '🇭🇰 香港 | HKG 4 #5'
+  - '🇭🇰 香港 | HKG 5 #6'
+  - '🇭🇰 香港 | HKG 6 #3'
+  - '🇭🇰 香港 | HKG 7 #2'
+  - '🇲🇾 马来西亚 | MYS #3'
+  - 🇲🇾 马来西亚 | MYS 2
+  - 🇲🇾 马来西亚 | MYS 3
+  - 🇲🇾 马来西亚 | MYS 4
+  - 🇲🇾 马来西亚 | MYS 5
+  - '🇸🇬 新加坡 | SGP 2 #5'
+  - '🇸🇬 新加坡 | SGP #4 #6'
+  - '🇹🇼 🇨🇳 台湾 | TWN #5'
+  - '🇹🇼 🇨🇳 台湾 | TWN 2 #9'
+  - '🇺🇸 美国 | USA #14'
+  - '🇺🇸 美国 | USA 2 #4'
+  - '🇺🇸 美国 | USA 4 #6'
+  - '🇺🇸 美国 | USA #5 #9'
+  - '🇺🇸 美国 | USA 7 #6'
+  - '🇺🇸 美国 | USA 8 #4'
+  - '🇺🇸 美国 | USA 9 #4'
+  - '🇺🇸 美国 | USA 10 #3'
+  - '🇺🇸 美国 | USA 11 #3'
+  - 🇺🇸 美国 | USA 12
+  - '🇺🇸 美国 | USA 13 #2'
+  - '🇺🇸 美国 | USA 15 #2'
+  - '🇺🇸 美国 | USA 16 #2'
+  - '🇺🇸 美国 | USA 18 #2'
+  - '🇺🇸 美国 | USA #19 #2'
+  - 🇺🇸 美国 | USA 21
+  - '🇺🇸 美国 | USA 22 #2'
+  - 🇩🇪DE_1|3.0MB/s
+  - 🇮🇹IT_7|1.6MB/s
+  - 🇫🇷FR_1|1.0MB/s
+  - 🇯🇵JP_1|4.6MB/s
+  - '🇩🇪 德国 | DEU 9 #3'
+  - '🇰🇷 韩国 | KOR #1 #23'
+  - '🇺🇸 美国 | USA #1 #5'
+  - '🇩🇪 德国 | DEU 4 #7'
+  - '🇩🇪 德国 | DEU 5 #3'
+  - '🇩🇪 德国 | DEU 6 #2'
+  - '🇫🇷 法国 | FRA #3'
+  - '🇮🇱 以色列 | ISR #3'
+  - '🇯🇵 日本 | JPN #9'
+  - '🇯🇵 日本 | JPN 2 #8'
+  - '🇰🇷 韩国 | KOR #10'
+  - '🇰🇷 韩国 | KOR 2 #5'
+  - '🇲🇾 马来西亚 | MYS #4'
+  - ProxyPool | 🇳🇱 荷兰 | NLD 4
+  - '🇸🇬 新加坡 | SGP 2 #6'
+  - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 2
+  - '🇺🇸 美国 | USA #15'
+  - '🇺🇸 美国 | USA 2 #5'
+  - '🇺🇸 美国 | USA 3 #7'
+  - '🇺🇸 美国 | USA 4 #7'
+  - '🇺🇸 美国 | USA 5 #2'
+  - '🇺🇸 美国 | USA 6 #6'
+  - '🇺🇸 美国 | USA 7 #7'
+  - '🇺🇸 美国 | USA 8 #5'
+  - '🇺🇸 美国 | USA 9 #5'
+  - '🇺🇸 美国 | USA 12 #2'
+  - '🇺🇸 美国 | USA 16 #3'
+  - 🇺🇸 美国 | USA 17
+  - '🇺🇸 美国 | USA 18 #3'
+  - 🇺🇸 美国 | USA 19
+  - '🇺🇸 美国 | USA 20 #3'
+  - '🇻🇳 越南 | VNM #2'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -97397,6 +98560,89 @@ proxy-groups:
   - '🇺🇸 美国 | USA 3 #6'
   - '🇺🇸 美国 | USA 4 #5'
   - '🇺🇸 美国 | USA 8 #3'
+  - 🇺🇸 机场推荐:dafei.de 美国 129
+  - 🇳🇴 机场推荐:dafei.de 挪威 01
+  - '@VPsave #6'
+  - '@vasl_bashim #1'
+  - '@VPsave #1 #5'
+  - '@VPsave #2 #4'
+  - '@VPsave #4 #3'
+  - '@VPsave #6 #2'
+  - 美国|@ripaojiedian
+  - '🇬🇧 英国 | GBR 3 #2'
+  - '🇺🇸 美国 | USA 20 #2'
+  - '🇨🇦 加拿大 | CAN #7'
+  - '🇩🇪 德国 | DEU #1 #3'
+  - '🇬🇧 英国 | GBR #8'
+  - '🇬🇧 英国 | GBR 2 #2'
+  - '🇬🇧 英国 | GBR 4 #2'
+  - '🇭🇰 香港 | HKG 3 #5'
+  - '🇭🇰 香港 | HKG 4 #5'
+  - '🇭🇰 香港 | HKG 5 #6'
+  - '🇭🇰 香港 | HKG 6 #3'
+  - '🇭🇰 香港 | HKG 7 #2'
+  - '🇲🇾 马来西亚 | MYS #3'
+  - 🇲🇾 马来西亚 | MYS 2
+  - 🇲🇾 马来西亚 | MYS 3
+  - 🇲🇾 马来西亚 | MYS 4
+  - 🇲🇾 马来西亚 | MYS 5
+  - '🇸🇬 新加坡 | SGP 2 #5'
+  - '🇸🇬 新加坡 | SGP #4 #6'
+  - '🇹🇼 🇨🇳 台湾 | TWN #5'
+  - '🇹🇼 🇨🇳 台湾 | TWN 2 #9'
+  - '🇺🇸 美国 | USA #14'
+  - '🇺🇸 美国 | USA 2 #4'
+  - '🇺🇸 美国 | USA 4 #6'
+  - '🇺🇸 美国 | USA #5 #9'
+  - '🇺🇸 美国 | USA 7 #6'
+  - '🇺🇸 美国 | USA 8 #4'
+  - '🇺🇸 美国 | USA 9 #4'
+  - '🇺🇸 美国 | USA 10 #3'
+  - '🇺🇸 美国 | USA 11 #3'
+  - 🇺🇸 美国 | USA 12
+  - '🇺🇸 美国 | USA 13 #2'
+  - '🇺🇸 美国 | USA 15 #2'
+  - '🇺🇸 美国 | USA 16 #2'
+  - '🇺🇸 美国 | USA 18 #2'
+  - '🇺🇸 美国 | USA #19 #2'
+  - 🇺🇸 美国 | USA 21
+  - '🇺🇸 美国 | USA 22 #2'
+  - 🇩🇪DE_1|3.0MB/s
+  - 🇮🇹IT_7|1.6MB/s
+  - 🇫🇷FR_1|1.0MB/s
+  - 🇯🇵JP_1|4.6MB/s
+  - '🇩🇪 德国 | DEU 9 #3'
+  - '🇰🇷 韩国 | KOR #1 #23'
+  - '🇺🇸 美国 | USA #1 #5'
+  - '🇩🇪 德国 | DEU 4 #7'
+  - '🇩🇪 德国 | DEU 5 #3'
+  - '🇩🇪 德国 | DEU 6 #2'
+  - '🇫🇷 法国 | FRA #3'
+  - '🇮🇱 以色列 | ISR #3'
+  - '🇯🇵 日本 | JPN #9'
+  - '🇯🇵 日本 | JPN 2 #8'
+  - '🇰🇷 韩国 | KOR #10'
+  - '🇰🇷 韩国 | KOR 2 #5'
+  - '🇲🇾 马来西亚 | MYS #4'
+  - ProxyPool | 🇳🇱 荷兰 | NLD 4
+  - '🇸🇬 新加坡 | SGP 2 #6'
+  - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 2
+  - '🇺🇸 美国 | USA #15'
+  - '🇺🇸 美国 | USA 2 #5'
+  - '🇺🇸 美国 | USA 3 #7'
+  - '🇺🇸 美国 | USA 4 #7'
+  - '🇺🇸 美国 | USA 5 #2'
+  - '🇺🇸 美国 | USA 6 #6'
+  - '🇺🇸 美国 | USA 7 #7'
+  - '🇺🇸 美国 | USA 8 #5'
+  - '🇺🇸 美国 | USA 9 #5'
+  - '🇺🇸 美国 | USA 12 #2'
+  - '🇺🇸 美国 | USA 16 #3'
+  - 🇺🇸 美国 | USA 17
+  - '🇺🇸 美国 | USA 18 #3'
+  - 🇺🇸 美国 | USA 19
+  - '🇺🇸 美国 | USA 20 #3'
+  - '🇻🇳 越南 | VNM #2'
   - DIRECT
 rules:
 - MATCH,🌍 手动切换
