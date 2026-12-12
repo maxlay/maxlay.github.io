@@ -105392,6 +105392,439 @@ proxies:
       Host: x4.j-9.de5.net
     v2ray-http-upgrade: true
   udp: true
+- name: 🇳🇱 11@shadowsockskeys
+  password: 0d4fee0a-feb3-47c9-96d8-b44cd0d0969d
+  port: 443
+  server: 93.119.195.207
+  skip-cert-verify: true
+  sni: nl.minon.pro
+  tls: false
+  type: hysteria2
+- name: 🇯🇵 11@exclavevpn
+  password: FuxeHy2_2026Pass
+  port: 443
+  server: 38.207.136.9
+  skip-cert-verify: true
+  sni: jp.fuxe-source.top
+  tls: false
+  type: hysteria2
+- name: 🇯🇵 10@exclavevpn
+  password: ae0bdd0d-4269-40df-a263-d3bbebb21ab0
+  port: 3488
+  server: 135.149.36.252
+  skip-cert-verify: true
+  sni: admin.blob.core.windows.net
+  tls: false
+  type: hysteria2
+- name: '@B2Hub #2'
+  obfs: salamander
+  obfs-password: 03746726cde807abcdd8a9ec7865afab
+  password: 1028c3c4285a.ba256f2ad3bf32bb
+  port: 500
+  server: 201.24.112.77
+  skip-cert-verify: false
+  sni: hy2.milyvpn.com
+  tls: false
+  type: hysteria2
+- name: 🧊1@oneclickvpnkrys
+  password: 121c1466-88d1-4747-8a3a-90cdfe6c9c01
+  port: 443
+  server: 150.241.107.130
+  sni: play2.garden-notes.casa
+  tls: false
+  type: hysteria2
+- name: 💠95@oneclickvpnkeys
+  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  port: 14443
+  server: 5.175.236.198
+  sni: top8hs.online
+  tls: false
+  type: hysteria2
+- name: '@OutlineReleasedKey #3'
+  password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
+  port: 443
+  server: 31.76.21.209
+  sni: pine60.gazette.help
+  tls: false
+  type: hysteria2
+- name: 💠41@oneclickvpnkeys
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: 217.60.94.247
+  sni: dc1.evilnet.lat
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #11 #2'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vPNjEy
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #12 #2'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vPNjEy
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  name: 🇭🇰[www.v2nodes.com] vless-HK
+  network: ws
+  port: 443
+  server: 185.155.235.58
+  servername: senflarelink-node-ze0qm5.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-ze0qm5.pages.dev
+    path: /
+- cipher: aes-256-gcm
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.75
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🏳[www.v2nodes.com] ss- #1'
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.224.222.136
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1622... #2'
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 34.241.13.130
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  password: CJmTCCx7Ltud
+  port: 443
+  server: 108.181.122.170
+  type: ss
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇨🇦 加拿大 | CAN #1 #6'
+  network: ws
+  port: 443
+  server: d3o03cukaajh88.cloudfront.net
+  servername: d3o03cukaajh88.cloudfront.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  ws-opts:
+    headers:
+      Host: d3o03cukaajh88.cloudfront.net
+    path: /
+- encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
+  http-opts:
+    headers:
+      Host:
+      - ajax.googleapis.com
+    method: GET
+    path:
+    - /
+  name: '🇩🇪 德国 | DEU #5 #10'
+  network: http
+  port: 8880
+  server: swe4.mlbaz.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #6 #8'
+  network: ws
+  port: 443
+  server: d2l5x8n8kpppv.cloudfront.net
+  servername: d2l5x8n8kpppv.cloudfront.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  ws-opts:
+    headers:
+      Host: d2l5x8n8kpppv.cloudfront.net
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇳🇴 挪威 | NOR #1 #2'
+  network: ws
+  port: 443
+  server: dgmhuqm87ko3p.cloudfront.net
+  servername: dgmhuqm87ko3p.cloudfront.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  ws-opts:
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #12 #8'
+  network: ws
+  port: 8443
+  server: 107.172.3.234
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
+  ws-opts:
+    path: /609f98eb5e487534
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #18 #4'
+  network: ws
+  port: 443
+  server: r5.xxd-8.ccwu.cc
+  servername: r5.xxd-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  ws-opts:
+    headers:
+      Host: r5.xxd-8.ccwu.cc
+    path: /zjfHzHW2tAxBbB
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: grpc
+  name: '🇨🇭 瑞士 | CHE #4'
+  network: grpc
+  port: 3280
+  server: ch1-6k9.wcloud.su
+  servername: ch1-6k9.wcloud.su
+  tls: true
+  type: vless
+  udp: true
+  uuid: c10d882e-f5e0-4015-9987-c566e43ef8ad
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #1 #6'
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.188.78.227
+  type: ss
+  udp: true
+- alpn:
+  - http/1.1
+  name: '🇩🇪 德国 | DEU 2 #9'
+  network: ws
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  port: 2053
+  server: 159.69.25.32
+  skip-cert-verify: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+- client-fingerprint: qq
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: lqf494l6wg00q71y
+  name: '🇩🇪 德国 | DEU 3 #10'
+  network: grpc
+  port: 443
+  server: 187.55.160.179
+  servername: alder-fen.cdn.cachefleet.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
+- client-fingerprint: chrome
+  name: '🇭🇰 香港 | HKG #2 #7'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 45.149.186.133
+  servername: senflarelink-node-h4pioc.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-h4pioc.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇭🇰 香港 | HKG #3 #8'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 122.10.119.252
+  servername: helloapps.cc.cd
+  tls: true
+  type: vless
+  udp: true
+  uuid: a21b9103-1693-49c1-8dc9-e8e8098ee969
+  ws-opts:
+    headers:
+      Host: helloapps.cc.cd
+    path: /
+- client-fingerprint: chrome
+  name: '🇰🇷 韩国 | KOR #2 #14'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 141.164.44.60
+  servername: senflarelink-node-2ott2x.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-2ott2x.pages.dev
+    path: /
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  name: '🇸🇬 新加坡 | SGP #6 #8'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 56.10.178.56
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #7 #10'
+  network: ws
+  packet-encoding: xudp
+  port: 2053
+  server: 117.55.232.3
+  servername: senflarelink-node-2ott2x.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-2ott2x.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #10 #10'
+  network: ws
+  packet-encoding: xudp
+  port: 756
+  server: 64.186.235.36
+  servername: senflarelink-node-2ott2x.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-2ott2x.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #13 #7'
+  network: ws
+  packet-encoding: xudp
+  port: 2053
+  server: 107.175.79.48
+  servername: senflarelink-node-ze0qm5.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-ze0qm5.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #14 #5'
+  network: ws
+  packet-encoding: xudp
+  port: 15984
+  server: 64.186.234.87
+  servername: senflarelink-node-ze0qm5.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-ze0qm5.pages.dev
+    path: /
+- name: '🇰🇷 韩国 | KOR #18'
+  server: 3.35.238.102
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  servername: count.naworld.kr
+  client-fingerprint: chrome
+  udp: true
+- name: '🇳🇱 荷兰 | NLD 5 #4'
+  server: a5f590g.nl9.hopnode.icu
+  port: 443
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  packet-encoding: xudp
+  reality-opts:
+    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
+    short-id: fc8e5fe34703dbb7
+  servername: a5f590g.nl9.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 929bd1552ca3
+  udp: true
+- name: '🇻🇳 越南 | VNM #3'
+  server: 103.162.14.250
+  port: 25272
+  type: vless
+  uuid: f592a058-bfb6-447e-b849-fd169b65b301
+  tls: true
+  reality-opts:
+    public-key: G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU
+    short-id: f3a10622fe
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
+    headers:
+      Host:
+      - www.cloudflare.com
+  udp: true
 proxy-groups:
 - name: 🚀 自动优选
   type: url-test
@@ -114356,6 +114789,43 @@ proxy-groups:
   - 'ProxyPool | 🇺🇸 美国 | USA 11 #2'
   - '🇺🇸 美国 | USA 27 #2'
   - 🇺🇸 美国 | USA 39
+  - 🇳🇱 11@shadowsockskeys
+  - 🇯🇵 11@exclavevpn
+  - 🇯🇵 10@exclavevpn
+  - '@B2Hub #2'
+  - 🧊1@oneclickvpnkrys
+  - 💠95@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
+  - 💠41@oneclickvpnkeys
+  - 'Telegram@vpnjey #11 #2'
+  - 'Telegram@vpnjey #12 #2'
+  - 🇭🇰[www.v2nodes.com] vless-HK
+  - 🇨🇭[www.v2nodes.com] ss-CH-1625...
+  - '🏳[www.v2nodes.com] ss- #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1622... #2'
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - '🇨🇦 加拿大 | CAN #1 #6'
+  - '🇩🇪 德国 | DEU #5 #10'
+  - '🇩🇪 德国 | DEU #6 #8'
+  - '🇳🇴 挪威 | NOR #1 #2'
+  - '🇺🇸 美国 | USA #12 #8'
+  - '🇺🇸 美国 | USA #18 #4'
+  - '🇨🇭 瑞士 | CHE #4'
+  - '🇩🇪 德国 | DEU #1 #6'
+  - '🇩🇪 德国 | DEU 2 #9'
+  - '🇩🇪 德国 | DEU 3 #10'
+  - '🇭🇰 香港 | HKG #2 #7'
+  - '🇭🇰 香港 | HKG #3 #8'
+  - '🇰🇷 韩国 | KOR #2 #14'
+  - '🇸🇬 新加坡 | SGP #6 #8'
+  - '🇺🇸 美国 | USA #7 #10'
+  - '🇺🇸 美国 | USA #10 #10'
+  - '🇺🇸 美国 | USA #13 #7'
+  - '🇺🇸 美国 | USA #14 #5'
+  - '🇰🇷 韩国 | KOR #18'
+  - '🇳🇱 荷兰 | NLD 5 #4'
+  - '🇻🇳 越南 | VNM #3'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -123323,6 +123793,43 @@ proxy-groups:
   - 'ProxyPool | 🇺🇸 美国 | USA 11 #2'
   - '🇺🇸 美国 | USA 27 #2'
   - 🇺🇸 美国 | USA 39
+  - 🇳🇱 11@shadowsockskeys
+  - 🇯🇵 11@exclavevpn
+  - 🇯🇵 10@exclavevpn
+  - '@B2Hub #2'
+  - 🧊1@oneclickvpnkrys
+  - 💠95@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
+  - 💠41@oneclickvpnkeys
+  - 'Telegram@vpnjey #11 #2'
+  - 'Telegram@vpnjey #12 #2'
+  - 🇭🇰[www.v2nodes.com] vless-HK
+  - 🇨🇭[www.v2nodes.com] ss-CH-1625...
+  - '🏳[www.v2nodes.com] ss- #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1622... #2'
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - '🇨🇦 加拿大 | CAN #1 #6'
+  - '🇩🇪 德国 | DEU #5 #10'
+  - '🇩🇪 德国 | DEU #6 #8'
+  - '🇳🇴 挪威 | NOR #1 #2'
+  - '🇺🇸 美国 | USA #12 #8'
+  - '🇺🇸 美国 | USA #18 #4'
+  - '🇨🇭 瑞士 | CHE #4'
+  - '🇩🇪 德国 | DEU #1 #6'
+  - '🇩🇪 德国 | DEU 2 #9'
+  - '🇩🇪 德国 | DEU 3 #10'
+  - '🇭🇰 香港 | HKG #2 #7'
+  - '🇭🇰 香港 | HKG #3 #8'
+  - '🇰🇷 韩国 | KOR #2 #14'
+  - '🇸🇬 新加坡 | SGP #6 #8'
+  - '🇺🇸 美国 | USA #7 #10'
+  - '🇺🇸 美国 | USA #10 #10'
+  - '🇺🇸 美国 | USA #13 #7'
+  - '🇺🇸 美国 | USA #14 #5'
+  - '🇰🇷 韩国 | KOR #18'
+  - '🇳🇱 荷兰 | NLD 5 #4'
+  - '🇻🇳 越南 | VNM #3'
   - DIRECT
 rules:
 - MATCH,🌍 手动切换
