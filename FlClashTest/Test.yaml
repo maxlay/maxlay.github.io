@@ -110685,6 +110685,408 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
   udp: true
+- name: '@OutlineReleasedKey #3 #2'
+  password: ZdckBHkteo9SFxcbcz7dVPw1
+  port: 34433
+  server: sync.lvregina.top
+  skip-cert-verify: true
+  sni: sync.lvregina.top
+  tls: false
+  type: hysteria2
+- name: '🇺🇸[www.v2nodes.com] vless-US-1... #4'
+  port: 29935
+  server: 154.36.144.92
+  tls: false
+  type: vless
+  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
+  ws-opts:
+    path: /
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1625...
+  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
+  port: 154
+  server: uk.fusetea.ir
+  type: ss
+- name: 新加坡|@ripaojiedian
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27200
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '日本|@ripaojiedian #2'
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27160
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇩🇪 德国 | DEU #26'
+  password: 2dede7dc-3b34-4fcb-a52a-92771fb01ce8
+  port: 49993
+  server: jpaws.5560721.xyz
+  skip-cert-verify: true
+  sni: dean.5560721.xyz
+  type: anytls
+  udp: true
+- encryption: mlkem768x25519plus.native.0rtt.MVGeBQnnWrFUL83Oc5z551B4O1qMRrA0VO09WrnegD0
+  name: '🇩🇪 德国 | DEU #1 #8'
+  port: 47936
+  server: 91.107.181.45
+  tls: false
+  type: vless
+  udp: true
+  uuid: 4cee6452-fc52-4fbb-b45a-b44831dbba3a
+  ws-opts:
+    path: /
+- encryption: mlkem768x25519plus.native.0rtt.WFh4FoFWbzlEhG2dPo0enynOVnf2rgeUAiNFy654Vws
+  name: '🇩🇪 德国 | DEU #2 #8'
+  port: 49345
+  server: 86.54.42.183
+  tls: false
+  type: vless
+  udp: true
+  uuid: 553479fc-6eef-463c-af8d-fb988324c4b7
+  ws-opts:
+    path: /
+- auth: 604e63be-a4bc-45da-a6c0-d7910f304f2f
+  name: '🇭🇰 香港 | HKG #1 #7'
+  password: 604e63be-a4bc-45da-a6c0-d7910f304f2f
+  port: 30000
+  server: gcmmyo11e.hk-node.552213.xyz
+  skip-cert-verify: true
+  sni: hk-ssl.552213.xyz
+  tls: false
+  type: hysteria2
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  name: '🇰🇷 韩国 | KOR #2 #15'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 43.202.3.34
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- encryption: mlkem768x25519plus.native.0rtt.LiAF7TBMB4ODfh3BchCzsFXcYv-Jb87Fshc5y_MnaTU
+  http-opts:
+    headers:
+      Host:
+      - chess.com
+    method: GET
+    path:
+    - /
+  name: '🇳🇱 荷兰 | NLD #2 #5'
+  network: http
+  port: 22
+  server: www.gostarmizban.com
+  tls: false
+  type: vless
+  udp: true
+  uuid: 57c63c0c-b059-4d93-9e3b-9808c9118a4b
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #6 #10'
+  network: ws
+  port: 443
+  server: cdn.664667.xyz
+  servername: baoke.664667.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: fa9e2f53-e59c-44c6-8799-c33bb59aa42f
+  ws-opts:
+    headers:
+      Host: baoke.664667.xyz
+    path: /u/special/video/HUNNHEIDFwkPFkZNEw8YFhZFSEpZWFRIQQkRFBJbG01DRFMVFRZWF1ZEDxFbFVsbTw9cWxBCQ1laXBsXQUVDDFUMAFZYAApQU09WFVcIUkQDC1BNQQEWRAxEWRoNCAAcWk4=
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #22 #3'
+  network: ws
+  port: 443
+  server: guessable-turnpikes.cdn-content.com
+  servername: guessable-turnpikes.cdn-content.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6629cf05-0fa0-480f-89b1-706f0a89f0d7
+  ws-opts:
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+    path: /ws
+- client-fingerprint: firefox
+  name: '🇺🇸 美国 | USA #23 #2'
+  network: ws
+  port: 443
+  server: 172.67.146.30
+  servername: 3.66-02.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  ws-opts:
+    headers:
+      Host: 3.66-02.kdns.fr
+    path: /75ORQgNr6jZIslIsSj
+- type: vless
+  name: '电报群：t.me/vvkj11 #8'
+  server: 185.228.74.217
+  port: 9096
+  uuid: 604d61ee-b3a2-4f87-ac55-92d088e1b33e
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.starterapp.ru
+  sni: www.starterapp.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA
+    short-id: e535a583
+- type: vless
+  name: 俄罗斯 (13)
+  server: 85.192.30.179
+  port: 8443
+  uuid: 1f93b2d4-f75b-411a-9142-137601d600f0
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg
+    short-id: abcd
+- type: vless
+  name: 荷兰 (7)
+  server: 88.210.12.89
+  port: 443
+  uuid: cfc856cf-f830-4f58-889c-11a7af76784e
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: n4k8s2u3p7.kaspers.icu
+  sni: n4k8s2u3p7.kaspers.icu
+  skip-cert-verify: false
+  reality-opts:
+    public-key: cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc
+    short-id: 2e7feb84
+- type: vless
+  name: 美国 (3)
+  server: 188.114.97.6
+  port: 443
+  uuid: c148c68d-aba0-44b8-8f93-ded816246e2c
+  udp: true
+  tls: true
+  servername: zaintest.vuclip.com.r3xxe.eu.cc
+  sni: zaintest.vuclip.com.r3xxe.eu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /us-gllc
+    headers:
+      Host: zaintest.vuclip.com.r3xxe.eu.cc
+- type: trojan
+  name: 美国 (4)
+  server: 104.19.9.47
+  port: 2096
+  password: vP!XvZBNdw.e*ddSgmH!
+  udp: true
+  tls: true
+  servername: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
+  sni: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tr/lqCTAonDgcErIZylZuNyy?ed=2560
+- type: vless
+  name: 俄罗斯
+  server: ridge79.nookandladle.xyz
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  tls: true
+  servername: ridge79.nookandladle.xyz
+  sni: ridge79.nookandladle.xyz
+  skip-cert-verify: false
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /api/ridge/r79-nl
+- type: vmess
+  name: 波兰
+  server: s7.serv00.com
+  port: 31206
+  uuid: d65d01ab-8021-4753-b77e-1c7c0f044e6f
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  servername: s7.serv00.com
+  sni: s7.serv00.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: s7.serv00.com
+- type: vless
+  name: 日本 (3)
+  server: 5.104.83.202
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- type: vless
+  name: 荷兰 (17)
+  server: 188.164.248.143
+  port: 443
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+  udp: true
+  tls: true
+  servername: youtube-user1980ai.894565.xyz
+  sni: youtube-user1980ai.894565.xyz
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /youtube-user1980ai
+    headers:
+      Host: youtube-user1980ai.894565.xyz
+- name: '🇭🇰 香港 | HKG 2 #7'
+  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+  port: 55102
+  server: h1.woyaosongwaimai.top
+  skip-cert-verify: true
+  sni: atlhk2.jueduibupao.top
+  type: anytls
+- name: '🇯🇵 日本 | JPN 2 #12'
+  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+  port: 55004
+  server: h1.woyaosongwaimai.top
+  skip-cert-verify: true
+  sni: atljp1.jueduibupao.top
+  type: anytls
+- name: '🇰🇷 韩国 | KOR #19'
+  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+  port: 55014
+  server: h1.woyaosongwaimai.top
+  skip-cert-verify: true
+  sni: atlkr1.jueduibupao.top
+  type: anytls
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  name: '🇰🇷 韩国 | KOR #1 #31'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 3.34.49.48
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: '🇪🇪 爱沙尼亚 | EST #3'
+  server: 153.56.229.81
+  port: 443
+  type: vless
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  tls: true
+  packet-encoding: xudp
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+  servername: 4d4f0et.ee5.safetunn.shop
+  client-fingerprint: firefox
+  udp: true
+- name: '🇮🇱 以色列 | ISR #4'
+  server: 109.66.98.63
+  port: 443
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
+  servername: 33999at.de22.hopnode.icu
+  client-fingerprint: firefox
+  udp: true
+- name: '🇮🇳 印度 | IND #7'
+  server: sythnrw7tsfcooft.9c020df8.e.yuetong.online
+  port: 443
+  type: vless
+  uuid: 77a231ec-7212-460d-a1c3-f003866fea09
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9DNVO1y88aJwyzhcHTE7lY9la7yso_eJf3crztIiUBU
+    short-id: 64de40c2
+  servername: www.te.com
+  client-fingerprint: chrome
+  udp: true
+- name: ProxyPool | 🇰🇷 韩国 | KOR
+  server: 43.202.3.34
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  servername: yjmotor.nepler.co
+  client-fingerprint: chrome
+  udp: true
+- name: 🇵🇱 波兰 | POL 2
+  server: 3642abt.pl4.hopnode.icu
+  port: 443
+  type: vless
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  tls: true
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+    short-id: 1fd40b10222db7e5
+  servername: 3642abt.pl4.hopnode.icu
+  client-fingerprint: firefox
+  udp: true
+- name: '🇸🇬 新加坡 | SGP #26'
+  server: wxkkglrzhl7wfb4u.59e03efe.e.yuetong.online
+  port: 443
+  type: vless
+  uuid: 77a231ec-7212-460d-a1c3-f003866fea09
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 7HzTSIyUPo_W9gqNaJzeJpwdu6wgVlSqVSeQ51MhpXs
+    short-id: a46042f0
+  servername: www.singtel.com
+  client-fingerprint: chrome
+  udp: true
+- name: '🇸🇬 新加坡 | SGP 2 #13'
+  server: 54.169.33.199
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
+    short-id: 819a87bf1651bf44
+  servername: task.tunai.io
+  client-fingerprint: chrome
+  udp: true
 proxy-groups:
 - name: 🚀 自动优选
   type: url-test
@@ -120049,6 +120451,40 @@ proxy-groups:
   - ProxyPool | 🇫🇷 法国 | FRA
   - '🇸🇪 瑞典 | SWE #4'
   - '🇸🇬 新加坡 | SGP #25'
+  - '@OutlineReleasedKey #3 #2'
+  - '🇺🇸[www.v2nodes.com] vless-US-1... #4'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1625...
+  - 新加坡|@ripaojiedian
+  - '日本|@ripaojiedian #2'
+  - '🇩🇪 德国 | DEU #26'
+  - '🇩🇪 德国 | DEU #1 #8'
+  - '🇩🇪 德国 | DEU #2 #8'
+  - '🇭🇰 香港 | HKG #1 #7'
+  - '🇰🇷 韩国 | KOR #2 #15'
+  - '🇳🇱 荷兰 | NLD #2 #5'
+  - '🇺🇸 美国 | USA #6 #10'
+  - '🇺🇸 美国 | USA #22 #3'
+  - '🇺🇸 美国 | USA #23 #2'
+  - '电报群：t.me/vvkj11 #8'
+  - 俄罗斯 (13)
+  - 荷兰 (7)
+  - 美国 (3)
+  - 美国 (4)
+  - 俄罗斯
+  - 波兰
+  - 日本 (3)
+  - 荷兰 (17)
+  - '🇭🇰 香港 | HKG 2 #7'
+  - '🇯🇵 日本 | JPN 2 #12'
+  - '🇰🇷 韩国 | KOR #19'
+  - '🇰🇷 韩国 | KOR #1 #31'
+  - '🇪🇪 爱沙尼亚 | EST #3'
+  - '🇮🇱 以色列 | ISR #4'
+  - '🇮🇳 印度 | IND #7'
+  - ProxyPool | 🇰🇷 韩国 | KOR
+  - 🇵🇱 波兰 | POL 2
+  - '🇸🇬 新加坡 | SGP #26'
+  - '🇸🇬 新加坡 | SGP 2 #13'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -129416,6 +129852,40 @@ proxy-groups:
   - ProxyPool | 🇫🇷 法国 | FRA
   - '🇸🇪 瑞典 | SWE #4'
   - '🇸🇬 新加坡 | SGP #25'
+  - '@OutlineReleasedKey #3 #2'
+  - '🇺🇸[www.v2nodes.com] vless-US-1... #4'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1625...
+  - 新加坡|@ripaojiedian
+  - '日本|@ripaojiedian #2'
+  - '🇩🇪 德国 | DEU #26'
+  - '🇩🇪 德国 | DEU #1 #8'
+  - '🇩🇪 德国 | DEU #2 #8'
+  - '🇭🇰 香港 | HKG #1 #7'
+  - '🇰🇷 韩国 | KOR #2 #15'
+  - '🇳🇱 荷兰 | NLD #2 #5'
+  - '🇺🇸 美国 | USA #6 #10'
+  - '🇺🇸 美国 | USA #22 #3'
+  - '🇺🇸 美国 | USA #23 #2'
+  - '电报群：t.me/vvkj11 #8'
+  - 俄罗斯 (13)
+  - 荷兰 (7)
+  - 美国 (3)
+  - 美国 (4)
+  - 俄罗斯
+  - 波兰
+  - 日本 (3)
+  - 荷兰 (17)
+  - '🇭🇰 香港 | HKG 2 #7'
+  - '🇯🇵 日本 | JPN 2 #12'
+  - '🇰🇷 韩国 | KOR #19'
+  - '🇰🇷 韩国 | KOR #1 #31'
+  - '🇪🇪 爱沙尼亚 | EST #3'
+  - '🇮🇱 以色列 | ISR #4'
+  - '🇮🇳 印度 | IND #7'
+  - ProxyPool | 🇰🇷 韩国 | KOR
+  - 🇵🇱 波兰 | POL 2
+  - '🇸🇬 新加坡 | SGP #26'
+  - '🇸🇬 新加坡 | SGP 2 #13'
   - DIRECT
 rules:
 - MATCH,🌍 手动切换
