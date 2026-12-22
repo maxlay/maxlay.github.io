@@ -141921,6 +141921,545 @@ proxies:
   servername: static.243.48.222.5.clients.your-server.de
   client-fingerprint: firefox
   udp: true
+- alpn:
+  - h3
+  name: 🇷🇺248987 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
+  password: '1798449136'
+  port: 443
+  server: 84.38.185.57
+  sni: us3.lumacache.com
+  tls: false
+  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: '🇧🇪 比利时 | BEL #11'
+  port: 1270
+  server: 82.152.192.177
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇧🇷 巴西 | BRA #1 #4'
+  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- client-fingerprint: qq
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 67h2o3erm0t9imsj
+  name: '🇩🇪 德国 | DEU 5 #15'
+  network: grpc
+  port: 443
+  server: 187.55.160.223
+  servername: thistle-reach.cdn.cachefleet.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 87eba22d-a232-4c12-8a80-a79aad0707d6
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU 10 #5'
+  port: 1270
+  server: 151.242.31.143
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- auth: 5ce9b619-d6bb-4681-88cf-7df615bf0c1e
+  name: '🇩🇪 德国 | DEU #11 #6'
+  password: 5ce9b619-d6bb-4681-88cf-7df615bf0c1e
+  port: 25285
+  server: 157.180.7.55
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU 18 #4'
+  port: 1270
+  server: 82.153.62.162
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU 20 #2'
+  port: 1270
+  server: 151.242.31.89
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇪🇪 爱沙尼亚 | EST #4'
+  port: 1270
+  server: 158.173.197.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇬🇧 英国 | GBR #2 #9'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 188.191.111.59
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #18'
+  port: 11371
+  server: 151.242.20.24
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇭🇷 HR_119
+  port: 1270
+  server: 82.47.142.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇮🇹 意大利 | ITA #1 #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.38
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: '🇲🇽 墨西哥 | MEX #4'
+  port: 1270
+  server: 151.242.20.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇵🇱 波兰 | POL #1 #6'
+  password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇸🇪 瑞典 | SWE 2 #7'
+  port: 1270
+  server: 62.93.166.174
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇦 乌克兰 | UKR #3'
+  port: 11371
+  server: 178.94.237.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇺🇦 乌克兰 | UKR #2 #2'
+  password: e9f9014a-5c7e-4110-92bf-3823df3d1398
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇺🇸 美国 | USA #42'
+  password: ba8ae6ca-a28d-422d-8887-251c132f6f6d
+  port: 10022
+  server: noded13.gykisjdcth.top
+  skip-cert-verify: true
+  sni: noded13.gykisjdcth.top
+  type: anytls
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA 5 #15'
+  port: 1270
+  server: 173.232.182.170
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #5 #19'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.36
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA 7 #23'
+  port: 11371
+  server: 45.43.206.132
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇺🇸 美国 | USA #7 #13'
+  network: ws
+  port: 443
+  server: 188.114.99.0
+  servername: umz3pte9u7ns.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-15bc2fc3cc9d
+  ws-opts:
+    headers:
+      Host: umz3pte9u7ns.pages.dev
+    path: /stream/PANEL_ZEUS/15bc2fc3cc9d
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA 9 #18'
+  port: 1270
+  server: 45.43.192.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA 11 #18'
+  port: 11371
+  server: 185.230.230.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇦🇹 奥地利 | AUT #10'
+  port: 1270
+  server: 82.110.60.26
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU 2 #17'
+  port: 1270
+  server: 151.242.31.134
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: grpc
+  name: '🇩🇪 德国 | DEU 4 #16'
+  network: grpc
+  port: 8443
+  server: 179.236.128.7
+  servername: cli3495.de2-vk6.wcloud.su
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0d8c7fde-f845-4cdf-b585-51e007998fd9
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU 9 #12'
+  port: 11371
+  server: 64.204.147.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇪🇸 西班牙 | ESP #11'
+  port: 11371
+  server: 151.247.78.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇫🇷 法国 | FRA #1 #9'
+  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #20'
+  port: 11371
+  server: 87.82.61.87
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇭🇰 香港 | HKG #1 #11'
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇮🇳 印度 | IND #1 #3'
+  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇮🇹 意大利 | ITA #1 #3'
+  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: ios
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 3e99d50d5740985d
+  name: '🇳🇱 荷兰 | NLD 2 #16'
+  network: grpc
+  port: 443
+  server: 189.74.114.126
+  servername: portal.noordeno.space
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
+- alpn:
+  - h2
+  client-fingerprint: ios
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: reserve-grpc
+  name: '🇳🇱 荷兰 | NLD 5 #7'
+  network: grpc
+  port: 31446
+  server: 46.19.64.16
+  servername: balancer.fast1984.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: b5f8dc26-f28e-4834-8e51-edfd6d99ebce
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA 8 #18'
+  port: 1270
+  server: 45.43.206.107
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #7 #14'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.99.82.25
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA 10 #20'
+  port: 1270
+  server: 188.208.51.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA 14 #9'
+  port: 11371
+  server: 76.9.109.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇨🇦 加拿大 | CAN #15'
+  server: 178.93.212.205
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: '🇨🇦 加拿大 | CAN 3 #4'
+  server: 178.93.212.169
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  udp: true
+- name: 'ProxyPool | 🇩🇪 德国 | DEU 3 #3'
+  server: leviko-de3481.shopingggg.ir
+  port: 443
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+  client-fingerprint: chrome
+  udp: true
+- name: 'ProxyPool | 🇩🇪 德国 | DEU 4 #3'
+  server: 64.204.147.61
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: ProxyPool | 🇩🇪 德国 | DEU 14
+  server: 84.75.64.151
+  port: 443
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  servername: c3c488t.de27.hopnode.icu
+  client-fingerprint: chrome
+  udp: true
+- name: ProxyPool | 🇩🇪 德国 | DEU 15
+  server: 151.242.31.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  udp: true
+- name: '🇩🇪 德国 | DEU 22 #2'
+  server: 151.242.31.133
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: '🇳🇱 荷兰 | NLD #23'
+  server: 217.217.212.7
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: '🇷🇺 俄罗斯 | RUS #12'
+  server: 200.165.230.156
+  port: 443
+  type: vless
+  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q
+    short-id: 4fa44664f6a566d3
+  servername: nordway.superbuba.top
+  client-fingerprint: firefox
+  udp: true
+- name: 🇸🇪 瑞典 | SWE 4
+  server: 151.247.88.52
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  udp: true
 proxy-groups:
 - name: 🚀 自动优选
   type: url-test
@@ -154178,6 +154717,57 @@ proxy-groups:
   - '🇺🇸 美国 | USA #41'
   - 'ProxyPool | 🇺🇸 美国 | USA 3 #5'
   - '🇺🇸 美国 | USA 6 #19'
+  - 🇷🇺248987 | ⚡️Telegram = t.me/S...
+  - '🇧🇪 比利时 | BEL #11'
+  - '🇧🇷 巴西 | BRA #1 #4'
+  - '🇩🇪 德国 | DEU 5 #15'
+  - '🇩🇪 德国 | DEU 10 #5'
+  - '🇩🇪 德国 | DEU #11 #6'
+  - '🇩🇪 德国 | DEU 18 #4'
+  - '🇩🇪 德国 | DEU 20 #2'
+  - '🇪🇪 爱沙尼亚 | EST #4'
+  - '🇬🇧 英国 | GBR #2 #9'
+  - '🇭🇰 香港 | HKG #18'
+  - 🇭🇷 HR_119
+  - '🇮🇹 意大利 | ITA #1 #2'
+  - '🇲🇽 墨西哥 | MEX #4'
+  - '🇵🇱 波兰 | POL #1 #6'
+  - '🇸🇪 瑞典 | SWE 2 #7'
+  - '🇺🇦 乌克兰 | UKR #3'
+  - '🇺🇦 乌克兰 | UKR #2 #2'
+  - '🇺🇸 美国 | USA #42'
+  - '🇺🇸 美国 | USA 5 #15'
+  - '🇺🇸 美国 | USA #5 #19'
+  - '🇺🇸 美国 | USA 7 #23'
+  - '🇺🇸 美国 | USA #7 #13'
+  - '🇺🇸 美国 | USA 9 #18'
+  - '🇺🇸 美国 | USA 11 #18'
+  - '🇦🇹 奥地利 | AUT #10'
+  - '🇩🇪 德国 | DEU 2 #17'
+  - '🇩🇪 德国 | DEU 4 #16'
+  - '🇩🇪 德国 | DEU 9 #12'
+  - '🇪🇸 西班牙 | ESP #11'
+  - '🇫🇷 法国 | FRA #1 #9'
+  - '🇬🇧 英国 | GBR #20'
+  - '🇭🇰 香港 | HKG #1 #11'
+  - '🇮🇳 印度 | IND #1 #3'
+  - '🇮🇹 意大利 | ITA #1 #3'
+  - '🇳🇱 荷兰 | NLD 2 #16'
+  - '🇳🇱 荷兰 | NLD 5 #7'
+  - '🇺🇸 美国 | USA 8 #18'
+  - '🇺🇸 美国 | USA #7 #14'
+  - '🇺🇸 美国 | USA 10 #20'
+  - '🇺🇸 美国 | USA 14 #9'
+  - '🇨🇦 加拿大 | CAN #15'
+  - '🇨🇦 加拿大 | CAN 3 #4'
+  - 'ProxyPool | 🇩🇪 德国 | DEU 3 #3'
+  - 'ProxyPool | 🇩🇪 德国 | DEU 4 #3'
+  - ProxyPool | 🇩🇪 德国 | DEU 14
+  - ProxyPool | 🇩🇪 德国 | DEU 15
+  - '🇩🇪 德国 | DEU 22 #2'
+  - '🇳🇱 荷兰 | NLD #23'
+  - '🇷🇺 俄罗斯 | RUS #12'
+  - 🇸🇪 瑞典 | SWE 4
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -166438,6 +167028,57 @@ proxy-groups:
   - '🇺🇸 美国 | USA #41'
   - 'ProxyPool | 🇺🇸 美国 | USA 3 #5'
   - '🇺🇸 美国 | USA 6 #19'
+  - 🇷🇺248987 | ⚡️Telegram = t.me/S...
+  - '🇧🇪 比利时 | BEL #11'
+  - '🇧🇷 巴西 | BRA #1 #4'
+  - '🇩🇪 德国 | DEU 5 #15'
+  - '🇩🇪 德国 | DEU 10 #5'
+  - '🇩🇪 德国 | DEU #11 #6'
+  - '🇩🇪 德国 | DEU 18 #4'
+  - '🇩🇪 德国 | DEU 20 #2'
+  - '🇪🇪 爱沙尼亚 | EST #4'
+  - '🇬🇧 英国 | GBR #2 #9'
+  - '🇭🇰 香港 | HKG #18'
+  - 🇭🇷 HR_119
+  - '🇮🇹 意大利 | ITA #1 #2'
+  - '🇲🇽 墨西哥 | MEX #4'
+  - '🇵🇱 波兰 | POL #1 #6'
+  - '🇸🇪 瑞典 | SWE 2 #7'
+  - '🇺🇦 乌克兰 | UKR #3'
+  - '🇺🇦 乌克兰 | UKR #2 #2'
+  - '🇺🇸 美国 | USA #42'
+  - '🇺🇸 美国 | USA 5 #15'
+  - '🇺🇸 美国 | USA #5 #19'
+  - '🇺🇸 美国 | USA 7 #23'
+  - '🇺🇸 美国 | USA #7 #13'
+  - '🇺🇸 美国 | USA 9 #18'
+  - '🇺🇸 美国 | USA 11 #18'
+  - '🇦🇹 奥地利 | AUT #10'
+  - '🇩🇪 德国 | DEU 2 #17'
+  - '🇩🇪 德国 | DEU 4 #16'
+  - '🇩🇪 德国 | DEU 9 #12'
+  - '🇪🇸 西班牙 | ESP #11'
+  - '🇫🇷 法国 | FRA #1 #9'
+  - '🇬🇧 英国 | GBR #20'
+  - '🇭🇰 香港 | HKG #1 #11'
+  - '🇮🇳 印度 | IND #1 #3'
+  - '🇮🇹 意大利 | ITA #1 #3'
+  - '🇳🇱 荷兰 | NLD 2 #16'
+  - '🇳🇱 荷兰 | NLD 5 #7'
+  - '🇺🇸 美国 | USA 8 #18'
+  - '🇺🇸 美国 | USA #7 #14'
+  - '🇺🇸 美国 | USA 10 #20'
+  - '🇺🇸 美国 | USA 14 #9'
+  - '🇨🇦 加拿大 | CAN #15'
+  - '🇨🇦 加拿大 | CAN 3 #4'
+  - 'ProxyPool | 🇩🇪 德国 | DEU 3 #3'
+  - 'ProxyPool | 🇩🇪 德国 | DEU 4 #3'
+  - ProxyPool | 🇩🇪 德国 | DEU 14
+  - ProxyPool | 🇩🇪 德国 | DEU 15
+  - '🇩🇪 德国 | DEU 22 #2'
+  - '🇳🇱 荷兰 | NLD #23'
+  - '🇷🇺 俄罗斯 | RUS #12'
+  - 🇸🇪 瑞典 | SWE 4
   - DIRECT
 rules:
 - MATCH,🌍 手动切换
