@@ -154866,6 +154866,480 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
   udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇭CH_1|3.2MB/s
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.209.97
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: '🇩🇪DE_1|3.2MB/s #2'
+  network: http
+  port: 80
+  server: grs3.camellora1.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_2|3.0MB/s
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 35.180.134.33
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪DE_4|1.2MB/s #2'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 43.114.187.182
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  fingerprint: e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be
+  name: '🇫🇮FI_2|2.9MB/s #2'
+  port: 443
+  server: f-input-1.kryvento.ir
+  servername: f-output-1.kryvento.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  fingerprint: e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be
+  name: '🇩🇪DE_7|2.9MB/s #2'
+  port: 443
+  server: g-input-1.kryvento.ir
+  servername: g-output-1.kryvento.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  xudp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+  name: 🇳🇱NL_14|1.6MB/s
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  server: 79.182.39.16
+  servername: 15b171g.nl7.h1clayd.click
+  tls: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  x-toolall-mihomo: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇨🇦CA_2|1.8MB/s
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0122
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_20|2.5MB/s
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0391
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰HK_1|2.6MB/s
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_2|2.1MB/s
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0586
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇬SG_1|1.2MB/s
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '🇬🇧GB_1|1.1MB/s #2'
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_16|2.2MB/s
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_3|3.1MB/s
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0592
+- name: '🇹🇼TW_2|1.3MB/s #2'
+  network: ws
+  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: /images
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_17|1011KB/s
+  port: 443
+  reality-opts:
+    public-key: y8-hfUvs9-MScp_tjMFi5LKuULGmnodHbI5Q_sTk_A0
+    short-id: ''
+  server: netherlands.vpnserverhub.com
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 38df4d1b-4eca-4b7f-b69d-92b9a95403d7
+  xudp: true
+- client-fingerprint: chrome
+  name: '🇺🇸US_21|1.4MB/s #2'
+  network: ws
+  port: 443
+  server: 151.101.21.242
+  servername: joyfuller-altruists.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: joyfuller-altruists.quick-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /ws
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_19|2.3MB/s
+  port: 25567
+  reality-opts:
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: 43dcff53849b81e6
+  server: 170.168.151.60
+  servername: kookas.fi
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8750dd5f-ad43-43b5-89a3-27271aff65fb
+  xudp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷KR_1|1017KB/s
+  password: NGmZZD-VDMrdpAkaML3pxBfL
+  port: 2056
+  server: 177.2.185.199
+  type: ss
+  udp: true
+- name: 'ProxyPool | 🇩🇪 德国 | DEU 8 #3'
+  server: zhenti.zalize.com
+  port: 443
+  type: vless
+  uuid: 97ff65fa-ce80-42ed-b546-1514829c4ce1
+  tls: true
+  encryption: mlkem768x25519plus.native.0rtt.L5jXw-7wN-AfP8yL2ZAcXrjC-ExaHJuPnOB6Q2p6BTg
+  servername: ded1.ircdn.lat
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /30262/api
+    headers:
+      Host: ded1.ircdn.lat
+    v2ray-http-upgrade: true
+  udp: true
+- name: '🇩🇪 德国 | DEU 11 #11'
+  server: 45.92.160.85
+  port: 8443
+  type: hysteria2
+  password: 1Bao3iudBk7TXRea
+  auth: 1Bao3iudBk7TXRea
+  sni: ru4-selfsni-node.nekopass.ru
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: 'ProxyPool | 🇫🇷 法国 | FRA #6'
+  server: 38.109.228.149
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇫🇷 法国 | FRA 3 #6'
+  server: 38.109.228.149
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  udp: true
+- name: 🇬🇧 英国 | GBR 7
+  server: 149.7.16.241
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🇬🇧 英国 | GBR 8
+  server: 149.7.16.241
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  udp: true
+- name: 🇬🇧 英国 | GBR 10
+  server: 185.156.51.10
+  port: 3030
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: Cq1eYw7bUou7Yyq5wKCTTVAKf15iH3gX
+  udp: true
+- name: '🇭🇰 香港 | HKG #20'
+  server: tool.toolfable.com
+  port: 443
+  type: vless
+  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: tool.toolfable.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /70079ed6b1a3
+    headers:
+      Host: tool.toolfable.com
+  udp: true
+- name: '🇭🇰 香港 | HKG 2 #15'
+  server: 47.86.198.75
+  port: 80
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  tls: false
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
+  udp: true
+- name: '🇮🇩 印尼 | IDN #4'
+  server: 103.77.106.197
+  port: 443
+  type: vless
+  uuid: ca89d559-5459-4bce-8ace-dd46bc72c7e7
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE
+    short-id: d89f9c220834f97d
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  udp: true
+- name: '🇳🇱 荷兰 | NLD 3 #17'
+  server: neth.bloody-vpn.fun
+  port: 443
+  type: vless
+  uuid: 2ac8e704-85c5-4253-9a49-669fa5a102f7
+  tls: true
+  servername: neth.bloody-vpn.fun
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vpn
+    headers:
+      Host: neth.bloody-vpn.fun
+  udp: true
+- name: '🇸🇬 新加坡 | SGP #33'
+  server: 138.2.102.168
+  port: 45119
+  type: vless
+  uuid: 61d839a8-2bc8-4739-a737-585d8fa38350
+  tls: false
+  packet-encoding: xudp
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 138.2.102.168
+  udp: true
+- name: '🇸🇬 新加坡 | SGP 2 #18'
+  server: 13.212.57.108
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: '🇸🇬 新加坡 | SGP 3 #10'
+  server: of.interviewpig.xyz
+  port: 443
+  type: vless
+  uuid: 35d4f917-83ff-479e-97f1-a8c83778c33d
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  flow: xtls-rprx-vision
+  servername: of.interviewpig.xyz
+  client-fingerprint: chrome
+  udp: true
+- name: 'ProxyPool | 🇺🇸 美国 | USA 8 #5'
+  server: 69.63.214.118
+  port: 8880
+  type: vmess
+  uuid: ec2070f7-407a-4b6a-9241-6805539ef817
+  alterId: 0
+  cipher: auto
+  tls: false
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ec2070f7-407a-4b6a-9241-6805539ef817-vm
+    headers:
+      Host: www.bing.com
+  udp: true
+- name: '🇺🇸 美国 | USA 9 #22'
+  server: 151.101.65.242
+  port: 443
+  type: vless
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+  udp: true
+- name: 'ProxyPool | 🇺🇸 美国 | USA 14 #4'
+  server: 199.232.153.242
+  port: 443
+  type: vless
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  tls: true
+  servername: anecdotal-part.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: anecdotal-part.video-streams.org
+  udp: true
+- name: '🇺🇸 美国 | USA 15 #11'
+  server: 129.146.20.52
+  port: 52709
+  type: vless
+  uuid: 53f28446-c866-4e3a-ba8e-be9e888d90a8
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 129.146.20.52
+  udp: true
 proxy-groups:
 - name: 🚀 自动优选
   type: url-test
@@ -168299,6 +168773,44 @@ proxy-groups:
   - '🇸🇪 瑞典 | SWE #11'
   - '🇺🇸 美国 | USA 5 #18'
   - '🇺🇸 美国 | USA 10 #24'
+  - 🇨🇭CH_1|3.2MB/s
+  - '🇩🇪DE_1|3.2MB/s #2'
+  - 🇩🇪DE_2|3.0MB/s
+  - '🇩🇪DE_4|1.2MB/s #2'
+  - '🇫🇮FI_2|2.9MB/s #2'
+  - '🇩🇪DE_7|2.9MB/s #2'
+  - 🇳🇱NL_14|1.6MB/s
+  - 🇨🇦CA_2|1.8MB/s
+  - 🇺🇸US_20|2.5MB/s
+  - 🇭🇰HK_1|2.6MB/s
+  - 🇯🇵JP_2|2.1MB/s
+  - 🇸🇬SG_1|1.2MB/s
+  - '🇬🇧GB_1|1.1MB/s #2'
+  - 🇩🇪DE_16|2.2MB/s
+  - 🇯🇵JP_3|3.1MB/s
+  - '🇹🇼TW_2|1.3MB/s #2'
+  - 🇳🇱NL_17|1011KB/s
+  - '🇺🇸US_21|1.4MB/s #2'
+  - 🇳🇱NL_19|2.3MB/s
+  - 🇰🇷KR_1|1017KB/s
+  - 'ProxyPool | 🇩🇪 德国 | DEU 8 #3'
+  - '🇩🇪 德国 | DEU 11 #11'
+  - 'ProxyPool | 🇫🇷 法国 | FRA #6'
+  - '🇫🇷 法国 | FRA 3 #6'
+  - 🇬🇧 英国 | GBR 7
+  - 🇬🇧 英国 | GBR 8
+  - 🇬🇧 英国 | GBR 10
+  - '🇭🇰 香港 | HKG #20'
+  - '🇭🇰 香港 | HKG 2 #15'
+  - '🇮🇩 印尼 | IDN #4'
+  - '🇳🇱 荷兰 | NLD 3 #17'
+  - '🇸🇬 新加坡 | SGP #33'
+  - '🇸🇬 新加坡 | SGP 2 #18'
+  - '🇸🇬 新加坡 | SGP 3 #10'
+  - 'ProxyPool | 🇺🇸 美国 | USA 8 #5'
+  - '🇺🇸 美国 | USA 9 #22'
+  - 'ProxyPool | 🇺🇸 美国 | USA 14 #4'
+  - '🇺🇸 美国 | USA 15 #11'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -181735,6 +182247,44 @@ proxy-groups:
   - '🇸🇪 瑞典 | SWE #11'
   - '🇺🇸 美国 | USA 5 #18'
   - '🇺🇸 美国 | USA 10 #24'
+  - 🇨🇭CH_1|3.2MB/s
+  - '🇩🇪DE_1|3.2MB/s #2'
+  - 🇩🇪DE_2|3.0MB/s
+  - '🇩🇪DE_4|1.2MB/s #2'
+  - '🇫🇮FI_2|2.9MB/s #2'
+  - '🇩🇪DE_7|2.9MB/s #2'
+  - 🇳🇱NL_14|1.6MB/s
+  - 🇨🇦CA_2|1.8MB/s
+  - 🇺🇸US_20|2.5MB/s
+  - 🇭🇰HK_1|2.6MB/s
+  - 🇯🇵JP_2|2.1MB/s
+  - 🇸🇬SG_1|1.2MB/s
+  - '🇬🇧GB_1|1.1MB/s #2'
+  - 🇩🇪DE_16|2.2MB/s
+  - 🇯🇵JP_3|3.1MB/s
+  - '🇹🇼TW_2|1.3MB/s #2'
+  - 🇳🇱NL_17|1011KB/s
+  - '🇺🇸US_21|1.4MB/s #2'
+  - 🇳🇱NL_19|2.3MB/s
+  - 🇰🇷KR_1|1017KB/s
+  - 'ProxyPool | 🇩🇪 德国 | DEU 8 #3'
+  - '🇩🇪 德国 | DEU 11 #11'
+  - 'ProxyPool | 🇫🇷 法国 | FRA #6'
+  - '🇫🇷 法国 | FRA 3 #6'
+  - 🇬🇧 英国 | GBR 7
+  - 🇬🇧 英国 | GBR 8
+  - 🇬🇧 英国 | GBR 10
+  - '🇭🇰 香港 | HKG #20'
+  - '🇭🇰 香港 | HKG 2 #15'
+  - '🇮🇩 印尼 | IDN #4'
+  - '🇳🇱 荷兰 | NLD 3 #17'
+  - '🇸🇬 新加坡 | SGP #33'
+  - '🇸🇬 新加坡 | SGP 2 #18'
+  - '🇸🇬 新加坡 | SGP 3 #10'
+  - 'ProxyPool | 🇺🇸 美国 | USA 8 #5'
+  - '🇺🇸 美国 | USA 9 #22'
+  - 'ProxyPool | 🇺🇸 美国 | USA 14 #4'
+  - '🇺🇸 美国 | USA 15 #11'
   - DIRECT
 rules:
 - MATCH,🌍 手动切换
