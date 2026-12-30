@@ -156618,6 +156618,498 @@ proxies:
     headers:
       Host: ghus19.westmgreen.com
   udp: true
+- name: 🇳🇱253837 | ⚡️Telegram = t.me/S...
+  password: OD6gGbGU9a
+  port: 443
+  server: 195.133.24.124
+  sni: hys26.wba-pn.ru
+  tls: false
+  type: hysteria2
+- name: 🇬🇧253838 | ⚡️Telegram = t.me/S...
+  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
+  port: 8443
+  server: 205.237.109.162
+  skip-cert-verify: true
+  sni: hopp-netherland-new.dynuddns.net
+  tls: false
+  type: hysteria2
+- name: 🇪🇪253746 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: 8be36a5c88bb383fc519239c2bb92bba
+  password: ae35dcfe-cc95-4f17-bcf6-e402a36fc3af
+  port: 8443
+  server: 79.98.37.253
+  sni: vpn-rating.space
+  tls: false
+  type: hysteria2
+- http-opts:
+    headers:
+      Host:
+      - newde2.setmedia.ir
+    path:
+    - /digikala
+  name: 🇩🇪DE_2|4.0MB/s
+  network: http
+  port: 8080
+  server: 178.83.46.80
+  type: vless
+  udp: true
+  uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
+  xudp: true
+- ip: 172.16.0.2/32
+  mtu: 1420
+  name: '🇨🇳CN_3|2.3MB/s #2'
+  port: 7281
+  private-key: mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8/Zog6ZW0c=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  server: 188.114.97.6
+  type: wireguard
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_9|1.2MB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.211.49.41
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 🇫🇮FI_1|4.0MB/s
+  port: 9443
+  server: s.vnexjet.ir
+  servername: s.vnexjet.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 88888888-8888-8888-8888-888888888888
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_42|4.1MB/s
+  network: ws
+  port: 443
+  server: 104.17.74.134
+  servername: s2.subs.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: d812bb31-0b21-4fb8-8c61-4034f6f42a74
+  ws-opts:
+    headers:
+      Host: s2.subs.ccwu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /?ed=2048
+  xudp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪DE_2|3.0MB/s #2'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.211.57.43
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_3|1.2MB/s
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.184.200
+  type: ss
+  udp: true
+- name: 🇹🇭TH_1|1.2MB/s
+  port: 9443
+  server: 103.58.150.11
+  skip-cert-verify: true
+  sni: 103.58.150.11
+  tls: true
+  type: http
+- client-fingerprint: chrome
+  name: 🇩🇪DE_14|3.0MB/s
+  network: ws
+  port: 443
+  server: columbia.edu
+  servername: wallweb-4ez.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  ws-opts:
+    headers:
+      Host: wallweb-4ez.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.89 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: firefox
+  name: 🇩🇪DE_15|1.5MB/s
+  network: ws
+  port: 443
+  server: balancer.davaibezbana.cc
+  servername: balancer.davaibezbana.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: d70566fa-e9cc-c350-8344-de15b860d8b3
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/533.4 (KHTML, like Gecko) Chrome/5.0.375.99 Safari/533.4
+    path: /upload/session
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇰🇬KG_1|1.1MB/s
+  port: 27105
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+  server: t9kxp226e.szf-7jzjeznleuxj-node.552213.xyz
+  servername: makona.is
+  tls: true
+  type: vless
+  udp: true
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇵🇱PL_1|2.1MB/s #2'
+  port: 443
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  server: plcdn-a1.msemse.ru
+  servername: plcdn-a1.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇵🇱PL_2|2.0MB/s
+  port: 443
+  reality-opts:
+    public-key: GmZv3anSeAeHr_cMFKr-6MPLli-nyKNatnY6P3AFK00
+    short-id: 9c2378562188c3cb
+  server: pl.bubahero.com
+  servername: pl.aether-runet.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: cd77623e-2363-4589-be00-6eab19ef3c6f
+  xudp: true
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_17|1.1MB/s
+  port: 443
+  reality-opts:
+    public-key: -sth-SZlad_ntEw6qg-ECr-RR02dLWIAlB5dzMVOml4
+    short-id: 3b44c5926c4c7a86
+  server: 82.148.239.201
+  servername: cloudru.bravada-connect.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 90ee59a4-1c0f-5e76-a407-20e11674764a
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_18|2.0MB/s
+  network: ws
+  port: 443
+  server: 84.38.184.32
+  servername: 84-38-184-32.sslip.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9791a066-8581-443f-84f5-2b63ba1eb4f8
+  ws-opts:
+    headers:
+      Host: 84-38-184-32.sslip.io
+      User-Agent: Mozilla/5.0 (Linux; Android 5.1; A1601 Build/LMY47I) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/52.0.2743.98 Mobile Safari/537.36
+    path: /stream/video41?smf_observe=m5GmY9XyqNcJARHXRT4koBYiluxXzrWjBpSH6anHHBA
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇧🇬BG_1|1.2MB/s
+  port: 443
+  reality-opts:
+    public-key: yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM
+    short-id: bf1e9d96359b4450
+  server: 45.137.201.245
+  servername: bl3-mwscloud.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  xudp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 549ae50c2f86
+  name: 🇩🇪DE_20|4.2MB/s
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: YNGpL-1SzV3163AjZFtvTP9e6TGyVtxlLQ8i4eouYBM
+    short-id: c0845270f1c8c575
+  server: 4dc0acg.de3.brisbyne.shop
+  servername: 4dc0acg.de3.brisbyne.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7c60796c-3790-41ef-b415-b54857b96df2
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇵🇱PL_4|3.3MB/s
+  port: 443
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  server: 177.202.71.170
+  servername: plcdn-a1.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  xudp: true
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+  name: 🇺🇸US_20|3.0MB/s
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  server: us.u1.1tut1.click
+  servername: id.vk.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7fe96d39-d98a-4bd1-9e40-8b37b721e09f
+  xudp: true
+- name: 🇨🇭CH_1|1.7MB/s
+  port: 9443
+  server: 169.150.197.247
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸US_21|1.6MB/s
+  port: 9443
+  server: 23.161.192.97
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇦🇿 AZ_45
+  server: o5cwa1mge.szf-7jzjeznleuxj-node.552213.xyz
+  port: 29105
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+  servername: makona.is
+  client-fingerprint: chrome
+  udp: true
+- name: '🇨🇱 智利 | CHL #2'
+  server: 130.94.104.132
+  port: 443
+  type: vless
+  uuid: 8380a294-f800-4fa1-aa02-fdaaf1e60316
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s
+    short-id: fc3c7dcee5b06c3b
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  udp: true
+- name: '🇩🇪 德国 | DEU #37'
+  server: 8.211.61.230
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '🇩🇪 德国 | DEU 3 #17'
+  server: 45.135.235.1
+  port: 443
+  type: vless
+  uuid: 61bbdd12-1ae7-42ad-9d76-b243c31e8516
+  tls: true
+  servername: permskiykray.click
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: permskiykray.click
+  udp: true
+- name: '🇩🇪 德国 | DEU 5 #20'
+  server: 172.238.113.152
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yb8c8s5gpblyhia7
+  udp: true
+- name: 'ProxyPool | 🇩🇪 德国 | DEU 7 #4'
+  server: 8.211.48.66
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '🇩🇪 德国 | DEU 9 #17'
+  server: 47.87.178.216
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- name: '🇩🇪 德国 | DEU 10 #9'
+  server: 47.87.184.48
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- name: '🇩🇪 德国 | DEU 13 #5'
+  server: 3.252.250.91
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: baBXuW0Z8T38K2Hk7a8LV5kVNX2Shpgqo5mUFJ3bFa4=
+  udp: true
+- name: '🇩🇪 德国 | DEU 16 #4'
+  server: 172.238.113.152
+  port: 8443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yb8c8s5gpblyhia7
+  udp: true
+- name: '🇩🇪 德国 | DEU 17 #6'
+  server: 43.114.144.5
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- name: '🇩🇪 德国 | DEU 19 #3'
+  server: 43.114.183.175
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- name: '🇩🇪 德国 | DEU 20 #3'
+  server: 47.87.184.38
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- name: '🇮🇹 意大利 | ITA 4 #6'
+  server: 45.137.201.93
+  port: 443
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM
+    short-id: bf1e9d96359b4450
+  servername: bl3-mwscloud.msemse.ru
+  client-fingerprint: firefox
+  udp: true
+- name: '🇯🇵 日本 | JPN #30'
+  server: 8.211.163.140
+  port: 80
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  tls: false
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
+  udp: true
+- name: '🇯🇵 日本 | JPN 2 #18'
+  server: 43.130.226.85
+  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: Asd1234567@
+  udp: true
+- name: '🇳🇱 荷兰 | NLD 6 #7'
+  server: amer.4x0.ir
+  port: 443
+  type: vless
+  uuid: ec1ad754-4ac8-4ed2-af70-2994fa95b1ea
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: amer.4x0.ir
+  client-fingerprint: chrome
+  udp: true
+- name: '🇳🇱 荷兰 | NLD 8 #3'
+  server: swi-mws.msemse.ru
+  port: 443
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw
+    short-id: eb13cdb2a5bce514
+  servername: swi-mws.msemse.ru
+  client-fingerprint: firefox
+  udp: true
+- name: '🇸🇪 瑞典 | SWE #12'
+  server: 185.229.221.61
+  port: 443
+  type: vless
+  uuid: 109bf263-84ae-4383-a535-9aa3afc41fea
+  tls: true
+  flow: xtls-rprx-vision
+  servername: app.mediarice.com
+  client-fingerprint: firefox
+  udp: true
+- name: '🇸🇬 新加坡 | SGP #35'
+  server: 95.40.61.101
+  port: 2105
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+  servername: makona.is
+  client-fingerprint: chrome
+  udp: true
+- name: '🇸🇬 新加坡 | SGP 2 #20'
+  server: 13.212.95.128
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
+    short-id: 819a87bf1651bf44
+  servername: reportstaging.spanasiacarrier.com
+  client-fingerprint: chrome
+  udp: true
+- name: '🇸🇬 新加坡 | SGP 3 #11'
+  server: 13.212.95.128
+  port: 8443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  udp: true
 proxy-groups:
 - name: 🚀 自动优选
   type: url-test
@@ -170203,6 +170695,52 @@ proxy-groups:
   - '🇺🇸 美国 | USA 13 #11'
   - '🇺🇸 美国 | USA 15 #12'
   - '🇺🇸 美国 | USA 16 #14'
+  - 🇳🇱253837 | ⚡️Telegram = t.me/S...
+  - 🇬🇧253838 | ⚡️Telegram = t.me/S...
+  - 🇪🇪253746 | ⚡️Telegram = t.me/S...
+  - 🇩🇪DE_2|4.0MB/s
+  - '🇨🇳CN_3|2.3MB/s #2'
+  - 🇩🇪DE_9|1.2MB/s
+  - 🇫🇮FI_1|4.0MB/s
+  - 🇺🇸US_42|4.1MB/s
+  - '🇩🇪DE_2|3.0MB/s #2'
+  - 🇩🇪DE_3|1.2MB/s
+  - 🇹🇭TH_1|1.2MB/s
+  - 🇩🇪DE_14|3.0MB/s
+  - 🇩🇪DE_15|1.5MB/s
+  - 🇰🇬KG_1|1.1MB/s
+  - '🇵🇱PL_1|2.1MB/s #2'
+  - 🇵🇱PL_2|2.0MB/s
+  - 🇩🇪DE_17|1.1MB/s
+  - 🇩🇪DE_18|2.0MB/s
+  - 🇧🇬BG_1|1.2MB/s
+  - 🇩🇪DE_20|4.2MB/s
+  - 🇵🇱PL_4|3.3MB/s
+  - 🇺🇸US_20|3.0MB/s
+  - 🇨🇭CH_1|1.7MB/s
+  - 🇺🇸US_21|1.6MB/s
+  - 🇦🇿 AZ_45
+  - '🇨🇱 智利 | CHL #2'
+  - '🇩🇪 德国 | DEU #37'
+  - '🇩🇪 德国 | DEU 3 #17'
+  - '🇩🇪 德国 | DEU 5 #20'
+  - 'ProxyPool | 🇩🇪 德国 | DEU 7 #4'
+  - '🇩🇪 德国 | DEU 9 #17'
+  - '🇩🇪 德国 | DEU 10 #9'
+  - '🇩🇪 德国 | DEU 13 #5'
+  - '🇩🇪 德国 | DEU 16 #4'
+  - '🇩🇪 德国 | DEU 17 #6'
+  - '🇩🇪 德国 | DEU 19 #3'
+  - '🇩🇪 德国 | DEU 20 #3'
+  - '🇮🇹 意大利 | ITA 4 #6'
+  - '🇯🇵 日本 | JPN #30'
+  - '🇯🇵 日本 | JPN 2 #18'
+  - '🇳🇱 荷兰 | NLD 6 #7'
+  - '🇳🇱 荷兰 | NLD 8 #3'
+  - '🇸🇪 瑞典 | SWE #12'
+  - '🇸🇬 新加坡 | SGP #35'
+  - '🇸🇬 新加坡 | SGP 2 #20'
+  - '🇸🇬 新加坡 | SGP 3 #11'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -183791,6 +184329,52 @@ proxy-groups:
   - '🇺🇸 美国 | USA 13 #11'
   - '🇺🇸 美国 | USA 15 #12'
   - '🇺🇸 美国 | USA 16 #14'
+  - 🇳🇱253837 | ⚡️Telegram = t.me/S...
+  - 🇬🇧253838 | ⚡️Telegram = t.me/S...
+  - 🇪🇪253746 | ⚡️Telegram = t.me/S...
+  - 🇩🇪DE_2|4.0MB/s
+  - '🇨🇳CN_3|2.3MB/s #2'
+  - 🇩🇪DE_9|1.2MB/s
+  - 🇫🇮FI_1|4.0MB/s
+  - 🇺🇸US_42|4.1MB/s
+  - '🇩🇪DE_2|3.0MB/s #2'
+  - 🇩🇪DE_3|1.2MB/s
+  - 🇹🇭TH_1|1.2MB/s
+  - 🇩🇪DE_14|3.0MB/s
+  - 🇩🇪DE_15|1.5MB/s
+  - 🇰🇬KG_1|1.1MB/s
+  - '🇵🇱PL_1|2.1MB/s #2'
+  - 🇵🇱PL_2|2.0MB/s
+  - 🇩🇪DE_17|1.1MB/s
+  - 🇩🇪DE_18|2.0MB/s
+  - 🇧🇬BG_1|1.2MB/s
+  - 🇩🇪DE_20|4.2MB/s
+  - 🇵🇱PL_4|3.3MB/s
+  - 🇺🇸US_20|3.0MB/s
+  - 🇨🇭CH_1|1.7MB/s
+  - 🇺🇸US_21|1.6MB/s
+  - 🇦🇿 AZ_45
+  - '🇨🇱 智利 | CHL #2'
+  - '🇩🇪 德国 | DEU #37'
+  - '🇩🇪 德国 | DEU 3 #17'
+  - '🇩🇪 德国 | DEU 5 #20'
+  - 'ProxyPool | 🇩🇪 德国 | DEU 7 #4'
+  - '🇩🇪 德国 | DEU 9 #17'
+  - '🇩🇪 德国 | DEU 10 #9'
+  - '🇩🇪 德国 | DEU 13 #5'
+  - '🇩🇪 德国 | DEU 16 #4'
+  - '🇩🇪 德国 | DEU 17 #6'
+  - '🇩🇪 德国 | DEU 19 #3'
+  - '🇩🇪 德国 | DEU 20 #3'
+  - '🇮🇹 意大利 | ITA 4 #6'
+  - '🇯🇵 日本 | JPN #30'
+  - '🇯🇵 日本 | JPN 2 #18'
+  - '🇳🇱 荷兰 | NLD 6 #7'
+  - '🇳🇱 荷兰 | NLD 8 #3'
+  - '🇸🇪 瑞典 | SWE #12'
+  - '🇸🇬 新加坡 | SGP #35'
+  - '🇸🇬 新加坡 | SGP 2 #20'
+  - '🇸🇬 新加坡 | SGP 3 #11'
   - DIRECT
 rules:
 - MATCH,🌍 手动切换
