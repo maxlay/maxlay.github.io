@@ -159237,6 +159237,383 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
+- cipher: aes-256-gcm
+  name: 🇬🇧 机场推荐:dafei.de 英国 07
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.111
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇨🇭 机场推荐:dafei.de 瑞士 03
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.194
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 机场推荐:dafei.de 德国 11 #2'
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 13.37.226.36
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪 机场推荐:dafei.de 德国 12
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.237.50.148
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪 机场推荐:dafei.de 德国 13
+  password: +SP/ygpfiZbKQB2NrA7MUbdXHs065lZGMaSc66eawgU=
+  port: 443
+  server: 54.170.166.197
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 机场推荐:dafei.de 德国 14 #2'
+  password: MlE86OLP6FMhrrFirsQuUhDUc1Zyad21/GL4qEFOpg4=
+  port: 443
+  server: 3.250.213.168
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇮🇱 机场推荐:dafei.de 以色列 02
+  network: ws
+  port: 443
+  server: 51.84.234.174
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 0a3515f1-a578-4a45-bd0f-5c6d9762a7c3
+  ws-opts:
+    path: /7788/secret
+  udp: true
+  servername: me-zzy.glnyhlgc.com
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇫🇮 机场推荐:dafei.de 芬兰 01 #3'
+  port: 443
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  server: fi-outgress.cdn.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  servername: fi-outgress.cdn.msemse.ru
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_11|3.4MB/s
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 13.38.35.1
+  type: ss
+  udp: true
+- http-opts:
+    headers:
+      Host:
+      - fast.com
+    path:
+    - /
+  name: 🇺🇸US_41|1.4MB/s
+  network: http
+  port: 443
+  server: 3.128.197.190
+  type: vless
+  udp: true
+  uuid: 40992c2a-513e-4837-9594-23411fd42afd
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: '🇭🇰HK_1|1.1MB/s #2'
+  network: ws
+  port: 443
+  server: copies-prevent-corporate-matt.trycloudflare.com
+  servername: copies-prevent-corporate-matt.trycloudflare.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: copies-prevent-corporate-matt.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+  xudp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_4|4.0MB/s
+  password: crQ/u2yhYOftKw1W41dny4lMF2Zhsb31kBK3OgaNCd8=
+  port: 443
+  server: 34.245.193.127
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_5|3.3MB/s
+  network: ws
+  password: 0c075281-23c1-4e73-b52f-86e6991a537c
+  port: 8443
+  server: 171.22.114.64
+  skip-cert-verify: false
+  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (X11; U; Linux x86_64; en-US) AppleWebKit/533.2 (KHTML, like Gecko) Chrome/5.0.342.1 Safari/533.2
+    path: /pg/li8571-f86256e9bb5299f2
+- client-fingerprint: chrome
+  name: 🇩🇪DE_6|3.9MB/s
+  network: ws
+  password: 0c075281-23c1-4e73-b52f-86e6991a537c
+  port: 8443
+  server: 178.105.105.182
+  skip-cert-verify: false
+  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
+- client-fingerprint: chrome
+  name: 🇩🇪DE_7|3.0MB/s
+  network: ws
+  port: 443
+  server: 185.250.180.103
+  servername: k0bqq.vgqb.an1.a6.edui.bbroot.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: k0bqq.vgqb.an1.a6.edui.bbroot.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.186 Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_8|2.7MB/s
+  network: ws
+  port: 8443
+  server: 72.60.35.189
+  servername: 7ab5k7jgo1.ts.edui.bbroot.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: 7ab5k7jgo1.ts.edui.bbroot.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.103 Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇳🇱NL_4|1.8MB/s
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  servername: space.byu.id.r3xxe.eu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9aecf22f-2cb9-41c8-b533-04534a5b150b
+  ws-opts:
+    headers:
+      Host: space.byu.id.r3xxe.eu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/43.0.2357.65 Safari/537.36
+    path: /sg-amz
+  xudp: true
+- name: 🇹🇼TW_1|2.5MB/s
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: /images
+- client-fingerprint: chrome
+  name: 🇯🇵JP_1|3.4MB/s
+  network: ws
+  port: 443
+  server: saas.sin.fan
+  servername: 8a4cf836.ys1.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 649781be-b5c8-431d-ba29-b535542d102c
+  ws-opts:
+    headers:
+      Host: 8a4cf836.ys1.ccwu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/40.0.2214.111 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_26|1.2MB/s
+  network: ws
+  port: 443
+  server: 104.18.85.29
+  servername: byyzz.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  ws-opts:
+    headers:
+      Host: byyzz.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.101 Safari/537.36
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇸🇬SG_1|3.0MB/s
+  network: ws
+  port: 2096
+  server: 172.64.153.109
+  servername: mohammad38526.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: mohammad38526.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.110 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇵🇱PL_2|1.8MB/s
+  port: 443
+  reality-opts:
+    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+    short-id: db6c5ea1b87e1f59
+  server: 82.22.41.62
+  servername: usher.ttvnw.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇩🇪DE_16|2.5MB/s
+  network: ws
+  port: 443
+  server: jjqtnnm.asldhdasc.co.uk
+  servername: kq5571e305.b-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3fba5b81-980f-4f0c-b047-40c5c812396a
+  ws-opts:
+    headers:
+      Host: kq5571e305.b-cdn.net
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.89 Safari/537.36
+    path: /50995cb4618e
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 🇷🇴RO_13|2.4MB/s
+  network: ws
+  port: 443
+  server: 82.148.239.211
+  servername: de10-ru.node.aleque-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  ws-opts:
+    headers:
+      Host: de10-ru.node.aleque-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /entry/aleque/de10
+  xudp: true
+- name: 🇮🇹IT_2|2.6MB/s
+  obfs: salamander
+  obfs-password: 38db7215428a2328ac66f512b3782c7d
+  password: 28b48446ccb714a831ed40b9dbd845e9
+  port: 52446
+  server: 104.105.95.80
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  type: hysteria2
+- name: '🇨🇭 瑞士 | CHE #19'
+  server: 178.83.209.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: '🇰🇷 韩国 | KOR 2 #14'
+  server: 43.203.192.202
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  servername: www.newlearnsoft.co.kr
+  client-fingerprint: chrome
+  udp: true
+- name: '🇳🇱 荷兰 | NLD 8 #4'
+  server: 95.155.131.133
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  udp: true
+- name: '🇵🇱 波兰 | POL #11'
+  server: 151.115.89.11
+  port: 6658
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: utpn.com
+  client-fingerprint: chrome
+  udp: true
+- name: '🇷🇺 俄罗斯 | RUS #14'
+  server: 143.246.207.12
+  port: 8443
+  type: vless
+  uuid: afb9a21c-f774-4a20-a594-34b846194854
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JGhXGwr3nDHTevDIpkTWWUknvyayA-pPmyv8_BLPIk0
+    short-id: 6164056fb5b6be
+  servername: tg.aerthion.ru
+  client-fingerprint: firefox
+  udp: true
 proxy-groups:
 - name: 🚀 自动优选
   type: url-test
@@ -173047,6 +173424,36 @@ proxy-groups:
   - '🇸🇪 瑞典 | SWE #13'
   - '🇸🇬 新加坡 | SGP #36'
   - 'ProxyPool | 🇺🇸 美国 | USA 4 #5'
+  - 🇬🇧 机场推荐:dafei.de 英国 07
+  - 🇨🇭 机场推荐:dafei.de 瑞士 03
+  - '🇩🇪 机场推荐:dafei.de 德国 11 #2'
+  - 🇩🇪 机场推荐:dafei.de 德国 12
+  - 🇩🇪 机场推荐:dafei.de 德国 13
+  - '🇩🇪 机场推荐:dafei.de 德国 14 #2'
+  - 🇮🇱 机场推荐:dafei.de 以色列 02
+  - '🇫🇮 机场推荐:dafei.de 芬兰 01 #3'
+  - 🇩🇪DE_11|3.4MB/s
+  - 🇺🇸US_41|1.4MB/s
+  - '🇭🇰HK_1|1.1MB/s #2'
+  - 🇩🇪DE_4|4.0MB/s
+  - 🇩🇪DE_5|3.3MB/s
+  - 🇩🇪DE_6|3.9MB/s
+  - 🇩🇪DE_7|3.0MB/s
+  - 🇩🇪DE_8|2.7MB/s
+  - 🇳🇱NL_4|1.8MB/s
+  - 🇹🇼TW_1|2.5MB/s
+  - 🇯🇵JP_1|3.4MB/s
+  - 🇺🇸US_26|1.2MB/s
+  - 🇸🇬SG_1|3.0MB/s
+  - 🇵🇱PL_2|1.8MB/s
+  - 🇩🇪DE_16|2.5MB/s
+  - 🇷🇴RO_13|2.4MB/s
+  - 🇮🇹IT_2|2.6MB/s
+  - '🇨🇭 瑞士 | CHE #19'
+  - '🇰🇷 韩国 | KOR 2 #14'
+  - '🇳🇱 荷兰 | NLD 8 #4'
+  - '🇵🇱 波兰 | POL #11'
+  - '🇷🇺 俄罗斯 | RUS #14'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -186860,6 +187267,36 @@ proxy-groups:
   - '🇸🇪 瑞典 | SWE #13'
   - '🇸🇬 新加坡 | SGP #36'
   - 'ProxyPool | 🇺🇸 美国 | USA 4 #5'
+  - 🇬🇧 机场推荐:dafei.de 英国 07
+  - 🇨🇭 机场推荐:dafei.de 瑞士 03
+  - '🇩🇪 机场推荐:dafei.de 德国 11 #2'
+  - 🇩🇪 机场推荐:dafei.de 德国 12
+  - 🇩🇪 机场推荐:dafei.de 德国 13
+  - '🇩🇪 机场推荐:dafei.de 德国 14 #2'
+  - 🇮🇱 机场推荐:dafei.de 以色列 02
+  - '🇫🇮 机场推荐:dafei.de 芬兰 01 #3'
+  - 🇩🇪DE_11|3.4MB/s
+  - 🇺🇸US_41|1.4MB/s
+  - '🇭🇰HK_1|1.1MB/s #2'
+  - 🇩🇪DE_4|4.0MB/s
+  - 🇩🇪DE_5|3.3MB/s
+  - 🇩🇪DE_6|3.9MB/s
+  - 🇩🇪DE_7|3.0MB/s
+  - 🇩🇪DE_8|2.7MB/s
+  - 🇳🇱NL_4|1.8MB/s
+  - 🇹🇼TW_1|2.5MB/s
+  - 🇯🇵JP_1|3.4MB/s
+  - 🇺🇸US_26|1.2MB/s
+  - 🇸🇬SG_1|3.0MB/s
+  - 🇵🇱PL_2|1.8MB/s
+  - 🇩🇪DE_16|2.5MB/s
+  - 🇷🇴RO_13|2.4MB/s
+  - 🇮🇹IT_2|2.6MB/s
+  - '🇨🇭 瑞士 | CHE #19'
+  - '🇰🇷 韩国 | KOR 2 #14'
+  - '🇳🇱 荷兰 | NLD 8 #4'
+  - '🇵🇱 波兰 | POL #11'
+  - '🇷🇺 俄罗斯 | RUS #14'
   - DIRECT
 rules:
 - MATCH,🌍 手动切换
