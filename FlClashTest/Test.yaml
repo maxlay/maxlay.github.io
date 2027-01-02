@@ -163252,6 +163252,497 @@ proxies:
   sni: api.push.apple.com
   tls: false
   type: hysteria2
+- name: '🇫🇷 机场推荐:dafei.de 法国 05 #3'
+  port: 9443
+  server: 213.139.9.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸 机场推荐:dafei.de 美国 11
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.221
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇺🇸 机场推荐:dafei.de 美国 17 #2'
+  port: 443
+  reality-opts:
+    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
+    short-id: a1b2c3d4e5f6
+  server: fin.linkroute.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 755fc463-e20f-40ee-88c6-2783f85da778
+  xudp: true
+  packet-encoding: xudp
+  servername: fin.linkroute.ru
+- client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.1KTAqnw9ZTyBZ5jwuy7vl-ua-xfZZRyBaVm5OROaK3A
+  name: '🇩🇪 机场推荐:dafei.de 德国 05 #2'
+  port: 2053
+  reality-opts:
+    public-key: he1UeXaphhTG2POp1Enl1nrtpqmKVB4eNJHTeBIQXTE
+    short-id: d25d7a81f4b68b72
+    support-x25519mlkem768: true
+  server: 178.20.209.45
+  tls: true
+  type: vless
+  udp: true
+  uuid: 781d4ed2-43fa-4d15-8215-97a92b25e7c2
+  xudp: true
+  packet-encoding: xudp
+  servername: www.microsoft.com
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇩🇪 机场推荐:dafei.de 德国 06 #2'
+  network: ws
+  port: 2083
+  server: 48.102.236.10
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
+  ws-opts:
+    path: /vless-ws
+  servername: speedtestmark.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇵🇱 机场推荐:dafei.de 波兰 01
+  port: 443
+  reality-opts:
+    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+    short-id: db6c5ea1b87e1f59
+  server: 82.22.41.57
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  xudp: true
+  packet-encoding: xudp
+  servername: usher.ttvnw.net
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '🇫🇮 机场推荐:dafei.de 芬兰 02 #3'
+  port: 443
+  reality-opts:
+    public-key: YTIQithMLctGvyJ_jWKFwogPPLql_i0Sp9eD5-wlRnA
+    short-id: 25df9556b53873fd
+  server: 5da348t.fi21.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  xudp: true
+  packet-encoding: xudp
+  servername: 5da348t.fi21.h1clayd.shop
+- name: 🇨🇦 机场推荐:dafei.de 加拿大 01
+  port: 9443
+  server: 181.215.52.16
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇺🇸US_3|2.3MB/s
+  network: ws
+  port: 443
+  server: adheres-scruple.quick-cdn.net
+  servername: adheres-scruple.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  ws-opts:
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/52.0.2743.116 Safari/537.36
+    path: /ws
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇪SE_2|2.1MB/s #2'
+  network: ws
+  port: 443
+  server: sub.veylr.org
+  servername: sub.veylr.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: dac794b9-5b6a-4015-9efc-df2f1b3a82f8
+  ws-opts:
+    headers:
+      Host: veylr.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /api/v2/live?ed=2560
+  xudp: true
+- name: 🇺🇸US_44|2.0MB/s
+  port: 9443
+  server: 38.95.111.194
+  skip-cert-verify: true
+  tls: true
+  type: http
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_1|1.7MB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.245.177.97
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_2|1.5MB/s
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.185.136
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: '🇳🇱NL_1|1.2MB/s #2'
+  network: ws
+  port: 2083
+  server: 141.0.187.228
+  servername: speedtestmark.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /vless-ws
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_5|1.5MB/s
+  network: ws
+  port: 2096
+  server: 217.163.76.206
+  servername: sub-tkhhahae2-rubika.maniyadg7shard.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: a3ad3c98-cb1c-4eda-bf74-455ed7723dc3
+  ws-opts:
+    headers:
+      Host: sub-tkhhahae2-rubika.maniyadg7shard.ir
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.101 Safari/537.36
+    path: /
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇳🇱NL_2|2.3MB/s
+  port: 11371
+  server: 95.155.131.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_20|1.7MB/s
+  network: ws
+  port: 443
+  server: barbered-mattocks.video-streams.org
+  servername: barbered-mattocks.video-streams.org
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  ws-opts:
+    headers:
+      Host: barbered-mattocks.video-streams.org
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: ios
+  name: 🇳🇱NL_10|1.8MB/s
+  network: ws
+  port: 2083
+  server: 153.76.190.31
+  servername: speedtestmark.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.186 Safari/537.36
+    path: /vless-ws
+  xudp: true
+- encryption: mlkem768x25519plus.native.0rtt.D14Ko__pI9wsfHgUtWe_pPdOBUNbIMq81c1w1SH2Nw4
+  name: 🇩🇪DE_12|3.1MB/s
+  port: 27208
+  server: www.fervian.ir
+  type: vless
+  udp: true
+  uuid: 81dfbb87-8a0a-4e72-b071-c0a30f63bc99
+  xudp: true
+- client-fingerprint: chrome
+  fingerprint: 59c3c35d69db8cdd8291eb7dde63401e35342409fefe934761345d087a56aeba
+  name: 🇩🇪DE_13|2.2MB/s
+  network: ws
+  port: 443
+  server: sos.v4.rnpteam.com
+  servername: force2-xn.lorqina.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55952c88-c044-4775-a20b-b50ef86b13f2
+  ws-opts:
+    headers:
+      Host: force2-xn.lorqina.ir
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.102 Safari/537.36
+    path: /
+  xudp: true
+- cipher: aes-256-gcm
+  name: 🇺🇦UA_1|2.8MB/s
+  password: c34c21b6-e9b4-3780-8f30-2c8308877b41
+  port: 20070
+  server: 112.49.58.0
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇳🇴NO_1|1.4MB/s
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 84.75.165.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸US_27|1.3MB/s #2'
+  network: ws
+  port: 443
+  server: piracy-android.video-streams.org
+  servername: piracy-android.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  ws-opts:
+    headers:
+      Host: piracy-android.video-streams.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36
+    path: /ws
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇵🇹PT_3|1.1MB/s
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 185.222.203.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇭CH_1|1.5MB/s
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.209.88
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_29|2.0MB/s
+  network: ws
+  port: 443
+  server: 146.75.41.242
+  servername: anecdotal-part.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  ws-opts:
+    headers:
+      Host: anecdotal-part.video-streams.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/37.0.2062.120 Safari/537.36
+    path: /ws
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_12|3.9MB/s
+  port: 8443
+  reality-opts:
+    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
+    short-id: f28145401b4f633a
+  server: 150.251.142.51
+  servername: ligastavok.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 491819d4-486e-4f7f-83d5-d3b7e3824186
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_16|2.0MB/s
+  port: 443
+  reality-opts:
+    public-key: SOVbXd7wgZc7eJ26XVJHHs0SL60TsJLkBk3T_i5rJTA
+    short-id: 733489ff15cccdc3
+  server: e8a4fat.de36.garnetvale.icu
+  servername: e8a4fat.de36.garnetvale.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd935b80-fbcf-4c71-b3bb-f3a56081624b
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_14|3.8MB/s
+  port: 8443
+  reality-opts:
+    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
+    short-id: f28145401b4f633a
+  server: 144.31.173.85
+  servername: ligastavok.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 62850eab-7d07-4bba-a589-59a2007d67c9
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_30|1.8MB/s
+  port: 443
+  reality-opts:
+    public-key: eqsVdvVdKt-E9SrP8jPaQSVE6f0oPYjNJWTxKGkXPRI
+    short-id: 6eb42a46a2e0564e
+  server: 192.220.35.23
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f23e991-37ac-4714-9abb-e5b1bf8b1161
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_15|1.9MB/s
+  port: 443
+  reality-opts:
+    public-key: tmzm3LLGT2PtgDh-mUrJxVSaUKWOHsFLR66U1I8DDEM
+    short-id: 1cc933544e5a3344
+  server: 144.31.172.196
+  servername: grafana.wetkiss.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8f3e293d-4462-46c5-b5f4-c263ca889d93
+  xudp: true
+- client-fingerprint: firefox
+  name: 🇳🇱NL_16|1.7MB/s
+  port: 443
+  server: 153.70.230.18
+  servername: media11139cff.juivert.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: ad2a3c5f-689a-437a-beae-768e96757c3f
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇺🇸US_46|1.8MB/s
+  network: ws
+  port: 443
+  server: piracy-android.video-streams.org
+  servername: piracy-android.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1d6659c2-65d4-4e8c-8632-59c6ed5d0e1d
+  ws-opts:
+    headers:
+      Host: piracy-android.video-streams.org
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/55.0.2883.91 Mobile Safari/537.36
+    path: /ws
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: ios
+  name: 🇺🇸US_48|1.2MB/s
+  network: ws
+  port: 443
+  server: 146.75.41.242
+  servername: piracy-android.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: f2a7b23e-6ec3-432b-8381-5219d80f606f
+  ws-opts:
+    headers:
+      Host: piracy-android.video-streams.org
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /ws
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇺🇸US_49|1.8MB/s
+  network: ws
+  port: 443
+  server: 146.75.41.242
+  servername: adheres-scruple.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6e03b469-ef2b-4679-9ded-af8800c3898e
+  ws-opts:
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /ws
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇺🇸US_50|2.6MB/s
+  network: ws
+  port: 443
+  server: 146.75.41.242
+  servername: adheres-scruple.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7443ec9d-4ded-409b-ac14-a20328502c13
+  ws-opts:
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /ws
+  xudp: true
 proxy-groups:
 - name: 🚀 自动优选
   type: url-test
@@ -177390,6 +177881,42 @@ proxy-groups:
   - '美国 929 #3'
   - 美国 930
   - 🇩🇪254894 | ⚡️Telegram = t.me/S...
+  - '🇫🇷 机场推荐:dafei.de 法国 05 #3'
+  - 🇺🇸 机场推荐:dafei.de 美国 11
+  - '🇺🇸 机场推荐:dafei.de 美国 17 #2'
+  - '🇩🇪 机场推荐:dafei.de 德国 05 #2'
+  - '🇩🇪 机场推荐:dafei.de 德国 06 #2'
+  - 🇵🇱 机场推荐:dafei.de 波兰 01
+  - '🇫🇮 机场推荐:dafei.de 芬兰 02 #3'
+  - 🇨🇦 机场推荐:dafei.de 加拿大 01
+  - 🇺🇸US_3|2.3MB/s
+  - '🇸🇪SE_2|2.1MB/s #2'
+  - 🇺🇸US_44|2.0MB/s
+  - 🇩🇪DE_1|1.7MB/s
+  - 🇩🇪DE_2|1.5MB/s
+  - '🇳🇱NL_1|1.2MB/s #2'
+  - 🇩🇪DE_5|1.5MB/s
+  - 🇳🇱NL_2|2.3MB/s
+  - 🇺🇸US_20|1.7MB/s
+  - 🇳🇱NL_10|1.8MB/s
+  - 🇩🇪DE_12|3.1MB/s
+  - 🇩🇪DE_13|2.2MB/s
+  - 🇺🇦UA_1|2.8MB/s
+  - 🇳🇴NO_1|1.4MB/s
+  - '🇺🇸US_27|1.3MB/s #2'
+  - 🇵🇹PT_3|1.1MB/s
+  - 🇨🇭CH_1|1.5MB/s
+  - 🇺🇸US_29|2.0MB/s
+  - 🇳🇱NL_12|3.9MB/s
+  - 🇩🇪DE_16|2.0MB/s
+  - 🇳🇱NL_14|3.8MB/s
+  - 🇺🇸US_30|1.8MB/s
+  - 🇳🇱NL_15|1.9MB/s
+  - 🇳🇱NL_16|1.7MB/s
+  - 🇺🇸US_46|1.8MB/s
+  - 🇺🇸US_48|1.2MB/s
+  - 🇺🇸US_49|1.8MB/s
+  - 🇺🇸US_50|2.6MB/s
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -191531,6 +192058,42 @@ proxy-groups:
   - '美国 929 #3'
   - 美国 930
   - 🇩🇪254894 | ⚡️Telegram = t.me/S...
+  - '🇫🇷 机场推荐:dafei.de 法国 05 #3'
+  - 🇺🇸 机场推荐:dafei.de 美国 11
+  - '🇺🇸 机场推荐:dafei.de 美国 17 #2'
+  - '🇩🇪 机场推荐:dafei.de 德国 05 #2'
+  - '🇩🇪 机场推荐:dafei.de 德国 06 #2'
+  - 🇵🇱 机场推荐:dafei.de 波兰 01
+  - '🇫🇮 机场推荐:dafei.de 芬兰 02 #3'
+  - 🇨🇦 机场推荐:dafei.de 加拿大 01
+  - 🇺🇸US_3|2.3MB/s
+  - '🇸🇪SE_2|2.1MB/s #2'
+  - 🇺🇸US_44|2.0MB/s
+  - 🇩🇪DE_1|1.7MB/s
+  - 🇩🇪DE_2|1.5MB/s
+  - '🇳🇱NL_1|1.2MB/s #2'
+  - 🇩🇪DE_5|1.5MB/s
+  - 🇳🇱NL_2|2.3MB/s
+  - 🇺🇸US_20|1.7MB/s
+  - 🇳🇱NL_10|1.8MB/s
+  - 🇩🇪DE_12|3.1MB/s
+  - 🇩🇪DE_13|2.2MB/s
+  - 🇺🇦UA_1|2.8MB/s
+  - 🇳🇴NO_1|1.4MB/s
+  - '🇺🇸US_27|1.3MB/s #2'
+  - 🇵🇹PT_3|1.1MB/s
+  - 🇨🇭CH_1|1.5MB/s
+  - 🇺🇸US_29|2.0MB/s
+  - 🇳🇱NL_12|3.9MB/s
+  - 🇩🇪DE_16|2.0MB/s
+  - 🇳🇱NL_14|3.8MB/s
+  - 🇺🇸US_30|1.8MB/s
+  - 🇳🇱NL_15|1.9MB/s
+  - 🇳🇱NL_16|1.7MB/s
+  - 🇺🇸US_46|1.8MB/s
+  - 🇺🇸US_48|1.2MB/s
+  - 🇺🇸US_49|1.8MB/s
+  - 🇺🇸US_50|2.6MB/s
   - DIRECT
 rules:
 - MATCH,🌍 手动切换
